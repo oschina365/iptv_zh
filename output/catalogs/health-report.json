@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-12-01T03:49:25Z",
+  "policy": {
+    "failure_threshold": 3,
+    "blocked_status_codes": [
+      401,
+      403,
+      451
+    ],
+    "blocked_counts_as_failure": false,
+    "probe_variants": 0,
+    "probe_segment": false,
+    "stale_retention_days": 30
+  },
+  "summary": {
+    "catalogs": 8,
+    "unique_urls": 11590,
+    "http_urls": 11577,
+    "unsupported_urls": 13,
+    "probed": 0,
+    "probed_ok": 0,
+    "probed_failed": 0,
+    "probed_blocked": 0,
+    "probed_skipped": 0,
+    "alive": 8347,
+    "dead": 0,
+    "unknown": 0,
+    "entries_total": 22874,
+    "entries_alive": 16363,
+    "entries_failing": 4263,
+    "entries_blocked": 2213,
+    "entries_dead": 0,
+    "entries_unsupported": 35,
+    "entries_cjk_names": 482,
+    "newly_dead": 0,
+    "restored": 0
+  },
+  "dead_streams": [],
+  "restored_streams": []
+}

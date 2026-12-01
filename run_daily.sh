@@ -2,21 +2,26 @@
 # 每日本地维护脚本：先抓取生成播放列表，再做直播源健康检测。
 #
 # 用法:
-#   bash run_daily.sh                   自动检测本地代理用于抓取，健康检测直连
+#   bash run_daily.sh                   抓取 + 主列表健康检测 + 分类列表批量检测
 #   bash run_daily.sh --no-proxy        全程直连
-#   bash run_daily.sh --proxy http://127.0.0.1:33210   两步都走代理
-#   bash run_daily.sh --no-health       只生成播放列表，不做健康检测
+#   bash run_daily.sh --proxy http://127.0.0.1:33210   抓取和检测都走代理
+#   bash run_daily.sh --no-health       只生成播放列表，不做任何健康检测
+#   bash run_daily.sh --no-catalogs     跳过分类/地区列表批量检测（全量实测约 10 分钟，视网络而定）
 #
 # 环境变量:
 #   PYTHON=python3                       指定 Python 解释器
 #   IPTV_PROXY=http://127.0.0.1:33210    抓取用代理（自动检测失效时使用）
 #   HEALTH_ARGS="--timeout 8 --workers 24"   追加给 health_check.py 的参数
+#   CATALOG_ARGS="--workers 32"          追加给 check_catalogs.py 的参数
 #   EXIT_DELAY=3                         结束后等待几秒再退出（0 = 立即退出）
 #
-# 日志写入 logs/run-YYYYmmdd-HHMMSS.log，自动只保留最近 30 份。
-# 执行顺序固定为 update_playlist.py -> health_check.py；前者失败会中止，不跑后者。
+# 执行顺序固定为 update_playlist.py -> health_check.py -> check_catalogs.py；
+# 前一步失败会中止后续步骤。
 
 set -uo pipefail
+
+# 统一让 Python 使用 UTF-8 输出，避免 Windows 控制台中文乱码。
+export PYTHONUTF8=1
 
 EXIT_DELAY="${EXIT_DELAY:-3}"
 case "$EXIT_DELAY" in
@@ -48,10 +53,11 @@ LOG_KEEP=30
 PROXY_MODE="auto"    # auto | none | explicit
 PROXY_URL=""
 RUN_HEALTH=1
+RUN_CATALOGS=1
 
 usage() {
   cat <<'EOF'
-每日本地维护：update_playlist.py -> health_check.py
+每日本地维护：update_playlist.py -> health_check.py -> check_catalogs.py
 
 用法:
   bash run_daily.sh [选项]
@@ -59,13 +65,15 @@ usage() {
 选项:
   --proxy URL     抓取和健康检测都走 HTTP 代理
   --no-proxy      全部直连，不使用代理
-  --no-health     只生成播放列表，跳过健康检测
+  --no-health     只生成播放列表，跳过所有健康检测
+  --no-catalogs   跳过分类/地区列表批量检测
   -h, --help      显示帮助
 
 环境变量:
   PYTHON           Python 解释器（默认 python）
   IPTV_PROXY       自动检测失败时使用的抓取代理
   HEALTH_ARGS      追加给 health_check.py 的参数
+  CATALOG_ARGS     追加给 check_catalogs.py 的参数
   EXIT_DELAY       结束后等待秒数（默认 3，0 = 立即退出）
 
 日志: logs/run-YYYYmmdd-HHMMSS-PID.log（保留最近 30 份）
@@ -94,6 +102,10 @@ while [ "$#" -gt 0 ]; do
       ;;
     --no-health)
       RUN_HEALTH=0
+      shift
+      ;;
+    --no-catalogs)
+      RUN_CATALOGS=0
       shift
       ;;
     -h|--help)
@@ -197,7 +209,7 @@ fi
 log "脚本目录：$SCRIPT_DIR"
 log "日志文件：$LOG_FILE"
 log "Python：$("$PYTHON" --version 2>&1)"
-log "执行顺序：update_playlist.py -> health_check.py"
+log "执行顺序：update_playlist.py -> health_check.py -> check_catalogs.py"
 
 # ---------------------------------------------------------------------------
 # 步骤 1：生成播放列表
@@ -244,6 +256,38 @@ if [ "$RUN_HEALTH" -eq 1 ]; then
   }
 else
   log "已按 --no-health 跳过健康检测。"
+fi
+
+# ---------------------------------------------------------------------------
+# 步骤 3：分类/地区列表批量检测
+# ---------------------------------------------------------------------------
+if [ "$RUN_CATALOGS" -eq 1 ]; then
+  if [ "$RUN_HEALTH" -ne 1 ]; then
+    log "已按 --no-health 跳过健康检测，分类列表检测一并跳过。"
+  else
+    CATALOG_EXTRA=()
+    if [ -n "${CATALOG_ARGS:-}" ]; then
+      read -r -a CATALOG_EXTRA <<<"$CATALOG_ARGS"
+    fi
+    CATALOG_CMD=("$PYTHON" "check_catalogs.py")
+    if [ -n "$UPDATE_PROXY" ]; then
+      CATALOG_CMD+=("--proxy" "$UPDATE_PROXY")
+      log "分类列表下载使用代理：$UPDATE_PROXY（直播源探测直连）"
+    else
+      log "分类列表下载直连（未使用代理）"
+    fi
+    if [ "${#CATALOG_EXTRA[@]}" -gt 0 ]; then
+      CATALOG_CMD+=("${CATALOG_EXTRA[@]}")
+    fi
+    run_step "分类列表批量检测（check_catalogs.py）" "${CATALOG_CMD[@]}" || {
+      status=$?
+      log "分类列表检测失败。"
+      cleanup_logs
+      finish "$status"
+    }
+  fi
+else
+  log "已按 --no-catalogs 跳过分类列表检测。"
 fi
 
 cleanup_logs

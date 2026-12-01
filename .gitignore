@@ -1,3 +1,5 @@
 __pycache__/
 *.py[cod]
 logs/
+# 约 10MB 的本地检测状态，仅本机使用；如需跨机器同步可删除此行
+state/catalog_health.json

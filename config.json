@@ -30,6 +30,71 @@
     "stale_retention_days": 60,
     "user_agent": "VLC/3.0.20 LibVLC/3.0.20"
   },
+  "catalogs": [
+    {
+      "key": "regions/ww",
+      "name": "全球地区",
+      "url": "https://iptv-org.github.io/iptv/regions/ww.m3u"
+    },
+    {
+      "key": "regions/asia",
+      "name": "亚洲频道",
+      "url": "https://iptv-org.github.io/iptv/regions/asia.m3u"
+    },
+    {
+      "key": "regions/eur",
+      "name": "欧洲频道",
+      "url": "https://iptv-org.github.io/iptv/regions/eur.m3u"
+    },
+    {
+      "key": "categories/news",
+      "name": "新闻频道",
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u"
+    },
+    {
+      "key": "categories/sports",
+      "name": "体育频道",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u"
+    },
+    {
+      "key": "categories/movies",
+      "name": "电影频道",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u"
+    },
+    {
+      "key": "categories/music",
+      "name": "音乐频道",
+      "url": "https://iptv-org.github.io/iptv/categories/music.m3u"
+    },
+    {
+      "key": "countries/cn",
+      "name": "中国大陆",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+    }
+  ],
+  "catalog_check": {
+    "failure_threshold": 3,
+    "timeout_seconds": 8,
+    "max_workers": 48,
+    "max_check_seconds": 7200,
+    "max_bytes": 262144,
+    "probe_variants": 0,
+    "probe_segment": false,
+    "verify_tls": false,
+    "blocked_status_codes": [
+      401,
+      403,
+      451
+    ],
+    "blocked_counts_as_failure": false,
+    "history_limit": 5,
+    "stale_retention_days": 30,
+    "user_agent": "VLC/3.0.20 LibVLC/3.0.20",
+    "localize_names": true,
+    "localize_groups": true,
+    "download_timeout_seconds": 180,
+    "download_retries": 2
+  },
   "schedule": "daily",
-  "note": "update_playlist.py 的筛选常量位于脚本顶部；health_check 段由 health_check.py 读取，其余字段仅作说明。"
+  "note": "update_playlist.py 的筛选常量位于脚本顶部；health_check / catalog_check 段分别由 health_check.py 和 check_catalogs.py 读取，其余字段仅作说明。"
 }

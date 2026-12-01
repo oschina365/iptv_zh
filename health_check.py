@@ -136,18 +136,18 @@ def _coerce(default: Any, value: Any) -> Any:
     return value if value is not None else default
 
 
-def load_config(path: Path) -> Dict[str, Any]:
+def load_config(path: Path, section: str = "health_check") -> Dict[str, Any]:
     config = dict(DEFAULT_CONFIG)
     try:
         raw = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     except (OSError, json.JSONDecodeError) as exc:
         print(f"warning: cannot read {path} ({exc}); using defaults", file=sys.stderr)
         raw = {}
-    section = raw.get("health_check") if isinstance(raw, dict) else None
-    if isinstance(section, dict):
+    values = raw.get(section) if isinstance(raw, dict) else None
+    if isinstance(values, dict):
         for key, default in DEFAULT_CONFIG.items():
-            if key in section:
-                config[key] = _coerce(default, section[key])
+            if key in values:
+                config[key] = _coerce(default, values[key])
     # Clamp values so a typo in config.json cannot break a run.
     config["failure_threshold"] = max(1, int(config["failure_threshold"]))
     config["timeout_seconds"] = max(1.0, min(120.0, float(config["timeout_seconds"])))
