@@ -1,0 +1,3615 @@
+{
+  "source": "https://github.com/iptv-org/iptv",
+  "api": "https://iptv-org.github.io/api",
+  "generated_at_utc": "2026-12-01T01:30:26Z",
+  "language_filter": [
+    "jpn",
+    "zho"
+  ],
+  "notes": "Public community playlist metadata. Stream availability and rights vary by broadcaster and region.",
+  "channel_count": 172,
+  "stream_count": 261,
+  "channels": [
+    {
+      "id": "BRTVKakuChildrensChannel.cn",
+      "name": "BRTV 卡酷少儿",
+      "original_name": "BRTV Kaku Childrens Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "kids"
+      ],
+      "streams": [
+        {
+          "url": "http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV1.cn",
+      "name": "CCTV-1 综合",
+      "original_name": "CCTV-1",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://198.204.240.250:82/live/cctv1.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://69.30.245.50/live/cctv1.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV10.cn",
+      "name": "CCTV-10 科教",
+      "original_name": "CCTV-10",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "education"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8",
+          "quality": "576i",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV11.cn",
+      "name": "CCTV-11 戏曲",
+      "original_name": "CCTV-11",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "music"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV12.cn",
+      "name": "CCTV-12 社会与法",
+      "original_name": "CCTV-12",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "lifestyle"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV13.cn",
+      "name": "CCTV-13 新闻",
+      "original_name": "CCTV-13",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://go.bkpcp.top/mg/cctv13",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV14.cn",
+      "name": "CCTV-14 少儿",
+      "original_name": "CCTV-14",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "kids"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV15.cn",
+      "name": "CCTV-15 音乐",
+      "original_name": "CCTV-15",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "music"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV16.cn",
+      "name": "CCTV-16 奥林匹克",
+      "original_name": "CCTV-16",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "sports"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV17.cn",
+      "name": "CCTV-17 农业农村",
+      "original_name": "CCTV-17",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "outdoor",
+        "education"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV2.cn",
+      "name": "CCTV-2 财经",
+      "original_name": "CCTV-2",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "business"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV3.cn",
+      "name": "CCTV-3 综艺",
+      "original_name": "CCTV-3",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "entertainment"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV4Asia.cn",
+      "name": "CCTV-4 中文国际亚洲",
+      "original_name": "CCTV-4 Asia",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV4Europe.cn",
+      "name": "CCTV-4 中文国际欧洲",
+      "original_name": "CCTV-4 Europe",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV4America.cn",
+      "name": "CCTV-4 中文国际美洲",
+      "original_name": "CCTV-4 America",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV4K.cn",
+      "name": "CCTV-4K 超高清",
+      "original_name": "CCTV-4K",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV5Plus.cn",
+      "name": "CCTV-5+ 体育赛事",
+      "original_name": "CCTV-5+",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "sports"
+      ],
+      "streams": [
+        {
+          "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV6.cn",
+      "name": "CCTV-6 电影",
+      "original_name": "CCTV-6",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "http://198.204.240.250:82/live/cctv6.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://69.30.245.50/live/cctv6.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://live.eac-news.com/CCTV/streams/cctv6.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV7.cn",
+      "name": "CCTV-7 国防军事",
+      "original_name": "CCTV-7",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "education"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV8.cn",
+      "name": "CCTV-8 电视剧",
+      "original_name": "CCTV-8",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "culture"
+      ],
+      "streams": [
+        {
+          "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV8K.cn",
+      "name": "CCTV-8K 超高清",
+      "original_name": "CCTV-8K",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://192.151.150.154/live/cctv8k.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTV9.cn",
+      "name": "CCTV-9 纪录",
+      "original_name": "CCTV-9",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "documentary"
+      ],
+      "streams": [
+        {
+          "url": "https://xykt-fix.github.io/Y77.m3u8",
+          "quality": "576i",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVWorldGeography.cn",
+      "name": "CCTV-世界地理",
+      "original_name": "CCTV-World Geography",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "education"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVWeaponTechnology.cn",
+      "name": "CCTV-兵器科技",
+      "original_name": "CCTV-Weapon & Technology",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "documentary"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVHealth.cn",
+      "name": "CCTV-卫生健康",
+      "original_name": "CCTV-Health",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "lifestyle"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVBilliards.cn",
+      "name": "CCTV-央视台球",
+      "original_name": "CCTV-Billiards",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "sports"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVCultureofQuality.cn",
+      "name": "CCTV-央视文化精品",
+      "original_name": "CCTV-Culture of Quality",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVWomensFashion.cn",
+      "name": "CCTV-女性时尚",
+      "original_name": "CCTV-Women's Fashion",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "lifestyle"
+      ],
+      "streams": [
+        {
+          "url": "http://223.110.245.169/PLTV/4/224/3221227026/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVNostalgiaTheater.cn",
+      "name": "CCTV-怀旧剧场",
+      "original_name": "CCTV-Nostalgia Theater",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "classic"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVTheFirstTheater.cn",
+      "name": "CCTV-第一剧场",
+      "original_name": "CCTV-The First Theater",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVStormTheater.cn",
+      "name": "CCTV-风云剧场",
+      "original_name": "CCTV-Storm Theater",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVStormFootball.cn",
+      "name": "CCTV-风云足球",
+      "original_name": "CCTV-Storm Football",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "sports"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVStormMusic.cn",
+      "name": "CCTV-风云音乐",
+      "original_name": "CCTV-Storm Music",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "music"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CCTVGolfTennis.cn",
+      "name": "CCTV-高尔夫·网球",
+      "original_name": "CCTV-Golf & Tennis",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "sports"
+      ],
+      "streams": [
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CHCAction.cn",
+      "name": "CHC动作电影",
+      "original_name": "CHC Action",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CHCHomeTheater.cn",
+      "name": "CHC家庭影院",
+      "original_name": "CHC Home Theater",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "VoATVChina.cn",
+      "name": "VOA美国之音",
+      "original_name": "VoA TV China",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "DragonTVInternational.cn",
+      "name": "东方卫视国际",
+      "original_name": "Dragon TV International",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://op-group1-swiftservesd-1.dens.tv/s/s29/index.m3u8",
+          "quality": "480p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "DongguanComprehensiveNewsChannel.cn",
+      "name": "东莞广播电视台",
+      "original_name": "Dongguan Comprehensive News Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CETV1.cn",
+      "name": "中国教育电视台",
+      "original_name": "CETV-1",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "education"
+      ],
+      "streams": [
+        {
+          "url": "http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CETV2.cn",
+      "name": "中国教育电视台",
+      "original_name": "CETV-2",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "education"
+      ],
+      "streams": [
+        {
+          "url": "http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ChinaWeatherChannel.cn",
+      "name": "中国气象频道",
+      "original_name": "China Weather Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "weather"
+      ],
+      "streams": [
+        {
+          "url": "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CNDFilmMiddleSchoolChannel.cn",
+      "name": "中央新影-中学生",
+      "original_name": "CND Film Middle School Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CNDFilmDiscoveryChannel.cn",
+      "name": "中央新影-发现之旅",
+      "original_name": "CND Film Discovery Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "documentary"
+      ],
+      "streams": [
+        {
+          "url": "http://125.210.152.18:9090/live/FXZL_750.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JilinRuralChannel.cn",
+      "name": "乡村频道",
+      "original_name": "Jilin Rural Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "lifestyle",
+        "science",
+        "education"
+      ],
+      "streams": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "YunnanSatelliteTV.cn",
+      "name": "云南卫视",
+      "original_name": "Yunnan Satellite TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://183.207.248.71/cntv/live1/yunnanstv/yunnanstv",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_YUNNAN/G_YUNNAN",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225591/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221225838/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.173/PLTV/4/224/3221225838/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://h5cul1yar48um3t.wcetv.com/hls/yunnantv.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "QTV4.cn",
+      "name": "休闲资讯频道",
+      "original_name": "QTV-4",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://119.166.53.110:85/tsfile/live/1004_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiPublicAgricultureChannel.cn",
+      "name": "公共·农业频道",
+      "original_name": "Jiangxi Public & Agriculture Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "BingtuanSatelliteTV.cn",
+      "name": "兵团卫视",
+      "original_name": "Bingtuan Satellite TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8",
+          "quality": "540p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "NeiMonggolTV.cn",
+      "name": "内蒙古广播电视台",
+      "original_name": "Nei Monggol TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://1.24.190.98:10080/hls/39/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://110.19.156.172:9901/tsfile/live/1003_1.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221225836/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+          "quality": "1080i",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
+          "quality": "960p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "LiangshanTV.cn",
+      "name": "凉山彝语频道",
+      "original_name": "Liangshan TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://118.122.2.29:9999/hls/47/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "BeijingSatelliteTV.cn",
+      "name": "北京卫视",
+      "original_name": "Beijing Satellite TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://go.bkpcp.top/mg/bjws",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://ivi.bupt.edu.cn/hls/btv1.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "NingxiaSatelliteChannel.cn",
+      "name": "卫视频道",
+      "original_name": "Ningxia Satellite Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "entertainment"
+      ],
+      "streams": [
+        {
+          "url": "http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8",
+          "quality": "540p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/ningxiastv/.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_NINGXIA/G_NINGXIA",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "SipingTV.cn",
+      "name": "四平广播电视台",
+      "original_name": "Siping TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "AnhuiTV.cn",
+      "name": "安徽卫视",
+      "original_name": "Anhui TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "AnshunComprehensiveNewsChannel.cn",
+      "name": "安顺新闻综合频道",
+      "original_name": "Anshun Comprehensive News Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiChildrensChannel.cn",
+      "name": "少儿频道",
+      "original_name": "Jiangxi Children's Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "kids",
+        "animation"
+      ],
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ShandongSatelliteTV.cn",
+      "name": "山东卫视",
+      "original_name": "Shandong Satellite TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://125.210.152.18:9090/live/SDWSHD_H265.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "KangbaTV.cn",
+      "name": "康巴卫视",
+      "original_name": "Kangba TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiMovieChannel.cn",
+      "name": "影视·旅游频道",
+      "original_name": "Jiangxi Movie Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "QTV3.cn",
+      "name": "影视频道",
+      "original_name": "QTV-3",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JilinMovieChannel.cn",
+      "name": "影视频道",
+      "original_name": "Jilin Movie Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "LanzhouCultureTourismChannel.cn",
+      "name": "文旅频道",
+      "original_name": "Lanzhou Culture & Tourism Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "culture"
+      ],
+      "streams": [
+        {
+          "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "QTV1.cn",
+      "name": "新闻综合频道",
+      "original_name": "QTV-1",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ChifengComprehensiveNewsChanel.cn",
+      "name": "新闻综合频道",
+      "original_name": "Chifeng Comprehensive News Chanel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "LanzhouComprehensiveNewsChannel.cn",
+      "name": "新闻综合频道",
+      "original_name": "Lanzhou Comprehensive News Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "NanchangNewsGeneralistChannel.cn",
+      "name": "新闻综合频道",
+      "original_name": "Nanchang News & Generalist Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HarbinComprehensiveNewsChannel.cn",
+      "name": "新闻综合频道",
+      "original_name": "Harbin Comprehensive News Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JingmenComprehensiveNewsChannel.cn",
+      "name": "新闻综合频道",
+      "original_name": "Jingmen Comprehensive News Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ChuxiongNewsChannel.cn",
+      "name": "新闻频道",
+      "original_name": "Chuxiong News Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "YichangSanxiaTravelLifeChannel.cn",
+      "name": "旅游生活频道",
+      "original_name": "Yichang Sanxia Travel & Life Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "travel"
+      ],
+      "streams": [
+        {
+          "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "YanbianCineseComprehensiveChannel.cn",
+      "name": "汉语综合频道",
+      "original_name": "Yanbian Cinese Comprehensive Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuSportsLeisureChannel.cn",
+      "name": "江苏体育休闲频道",
+      "original_name": "Jiangsu Sports & Leisure Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "sports"
+      ],
+      "streams": [
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.249.12/PLTV/4/224/3221225935/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225935/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuPublicNewsChannel.cn",
+      "name": "江苏公共新闻",
+      "original_name": "Jiangsu Public & News Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuSatelliteTV.cn",
+      "name": "江苏卫视",
+      "original_name": "Jiangsu Satellite TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/hdjiangsustv/.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-jiangsustv/HD-2500k-1080P-jiangsustv",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.71/cntv/live1/jiangsustv/jiangsustv",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.71/gitv/live1/JSWS-HD/JSWS-HD",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.249.34/PLTV/4/224/3221227402/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuCityChannel.cn",
+      "name": "江苏城市频道",
+      "original_name": "Jiangsu City Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221225929/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuMovieChannel.cn",
+      "name": "江苏影视频道",
+      "original_name": "Jiangsu Movie Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_JSYS/G_JSYS",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuEducationalChannel.cn",
+      "name": "江苏教育频道",
+      "original_name": "Jiangsu Educational Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "education"
+      ],
+      "streams": [
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_JSJY/G_JSJY",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangsuVarietyChannel.cn",
+      "name": "江苏综艺频道",
+      "original_name": "Jiangsu Variety Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "entertainment"
+      ],
+      "streams": [
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HebeiTV.cn",
+      "name": "河北电视台",
+      "original_name": "Hebei TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+          "quality": "2160p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
+          "quality": "540p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ZhejiangSatelliteTV.cn",
+      "name": "浙江卫视",
+      "original_name": "Zhejiang Satellite TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://112.25.48.68/live/program/live/zjwshd/4000000/mnf.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-zhejiangstv/HD-2500k-1080P-zhejiangstv",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.71/cntv/live1/zhejiangstv/zhejiangstv",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_ZHEJIANG/G_ZHEJIANG",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.249.34/PLTV/4/224/3221227393/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.243.173/PLTV/3/224/3221227215/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227483/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221227393/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.254.210:6610/cntv/live1/zhejiangstv/zhejiangstv/1.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ShenzhenSatelliteTV.cn",
+      "name": "深圳卫视",
+      "original_name": "Shenzhen Satellite TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://112.25.48.68/live/program/live/szwshd/4000000/mnf.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/hdshenzhenstv/.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shenzhenstv/HD-2500k-1080P-shenzhenstv",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225741/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
+          "quality": "2160p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HunanEconomyChannel.cn",
+      "name": "湖南经视",
+      "original_name": "Hunan Economy Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ChuzhouPublicChannel.cn",
+      "name": "滁州市广播电视台 公共频道",
+      "original_name": "Chuzhou Public Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://live.cztv.cc:85/live/ggpd.m3u8",
+          "quality": "400p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ChuzhouNewsChannel.cn",
+      "name": "滁州市广播电视台 新闻综合频道",
+      "original_name": "Chuzhou News Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://live.cztv.cc:85/live/xwpd.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ChuzhouScienceEducationChannel.cn",
+      "name": "滁州市广播电视台 科教频道",
+      "original_name": "Chuzhou Science & Education Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "science",
+        "education"
+      ],
+      "streams": [
+        {
+          "url": "http://live.cztv.cc:85/live/sjpd.m3u8",
+          "quality": "400p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ChaozhouPublicChannel.cn",
+      "name": "潮州公共",
+      "original_name": "Chaozhou Public Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "QTV2.cn",
+      "name": "生活服务频道",
+      "original_name": "QTV-2",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "lifestyle"
+      ],
+      "streams": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JilinLifestyleChannel.cn",
+      "name": "生活频道",
+      "original_name": "Jilin Lifestyle Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "lifestyle"
+      ],
+      "streams": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "BaichengTV.cn",
+      "name": "白城新闻综合频道",
+      "original_name": "Baicheng TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "FujianComprehensiveChannel.cn",
+      "name": "福建综合频道",
+      "original_name": "Fujian Comprehensive Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://120.39.52.202:5140/福建综合",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "DocumentaryHumanitiesChannel.cn",
+      "name": "纪实人文频道",
+      "original_name": "Documentary Humanities Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiEconomyLifeChannel.cn",
+      "name": "经济生活频道",
+      "original_name": "Jiangxi Economy & Life Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "business"
+      ],
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "YichangSanxiaGeneralChannel.cn",
+      "name": "综合频道",
+      "original_name": "Yichang Sanxia General Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "GuangxiVarietyTravelChannel.cn",
+      "name": "综艺旅游频道",
+      "original_name": "Guangxi Variety & Travel Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general",
+        "travel"
+      ],
+      "streams": [
+        {
+          "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TonghuaTV.cn",
+      "name": "通化县广播电视台",
+      "original_name": "Tonghua TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://139.211.217.79:9004/hls/75/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "QTV5.cn",
+      "name": "都市频道",
+      "original_name": "QTV-5",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JilinCityChannel.cn",
+      "name": "都市频道",
+      "original_name": "Jilin City Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "lifestyle"
+      ],
+      "streams": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "JiangxiCityChannel.cn",
+      "name": "都市频道",
+      "original_name": "Jiangxi City Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HunanWomensChannel.cn",
+      "name": "长沙女性频道",
+      "original_name": "Hunan Womens Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "lifestyle"
+      ],
+      "streams": [
+        {
+          "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HunanPoliticsLawChannel.cn",
+      "name": "长沙政法频道",
+      "original_name": "Hunan Politics & Law Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "legislative"
+      ],
+      "streams": [
+        {
+          "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HunanNewsChannel.cn",
+      "name": "长沙新闻频道",
+      "original_name": "Hunan News Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "QTV6.cn",
+      "name": "青少旅游频道",
+      "original_name": "QTV-6",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "lifestyle",
+        "kids"
+      ],
+      "streams": [
+        {
+          "url": "http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playlive=1",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "BreadTV.cn",
+      "name": "面包台",
+      "original_name": "Bread TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "FengshangShoppingChannel.cn",
+      "name": "风尚购物",
+      "original_name": "Fengshang Shopping Channel",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "shop"
+      ],
+      "streams": [
+        {
+          "url": "http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HeilongjiangTV.cn",
+      "name": "黑龙江电视台",
+      "original_name": "Heilongjiang TV",
+      "country": "CN",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HOYInfotainment.hk",
+      "name": "HOY 資訊台",
+      "original_name": "HOY Infotainment",
+      "country": "HK",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "Jade.hk",
+      "name": "TVB翡翠台",
+      "original_name": "Jade",
+      "country": "HK",
+      "languages": [],
+      "categories": [
+        "entertainment"
+      ],
+      "streams": [
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "AsianDrama.hk",
+      "name": "亞洲劇台",
+      "original_name": "Asian Drama",
+      "country": "HK",
+      "languages": [],
+      "categories": [
+        "entertainment"
+      ],
+      "streams": [
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CelestialMovies.hk",
+      "name": "天映频道",
+      "original_name": "Celestial Movies",
+      "country": "HK",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8",
+          "quality": "576i",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "RTHKTV31.hk",
+      "name": "港台電視31",
+      "original_name": "RTHK TV 31",
+      "country": "HK",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8",
+          "quality": "360p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "RTHKTV32.hk",
+      "name": "港台電視32",
+      "original_name": "RTHK TV 32",
+      "country": "HK",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/master.m3u8",
+          "quality": "360p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "RTHKTV33.hk",
+      "name": "港台電視33",
+      "original_name": "RTHK TV 33",
+      "country": "HK",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "RTHKTV34.hk",
+      "name": "港台電視34",
+      "original_name": "RTHK TV 34",
+      "country": "HK",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "RTHKTV35.hk",
+      "name": "港台電視35",
+      "original_name": "RTHK TV 35",
+      "country": "HK",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "MeiAhMovieChannel.hk",
+      "name": "美亞電影台",
+      "original_name": "Mei Ah Movie Channel",
+      "country": "HK",
+      "languages": [],
+      "categories": [
+        "movies"
+      ],
+      "streams": [
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HongKongInternationalBusinessChannel.hk",
+      "name": "香港國際財經台",
+      "original_name": "Hong Kong International Business Channel",
+      "country": "HK",
+      "languages": [],
+      "categories": [
+        "business"
+      ],
+      "streams": [
+        {
+          "url": "https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "PhoenixChineseChannel.hk",
+      "name": "鳳凰衛視中文台",
+      "original_name": "Phoenix Chinese Channel",
+      "country": "HK",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://125.210.152.18:9090/live/FHZW_1200.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/3/224/3221226922/index.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "PhoenixInfoNewsChannel.hk",
+      "name": "鳳凰衛視資訊台",
+      "original_name": "Phoenix InfoNews Channel",
+      "country": "HK",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://125.210.152.18:9090/live/FHZX_1200.m3u8",
+          "quality": "576p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "http://php.17186.eu.org/phtv/fhzx.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://op-group1-swiftservehd-1.dens.tv/s/s23/index.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "GoldenJade.hk",
+      "name": "黃金翡翠台",
+      "original_name": "Golden Jade",
+      "country": "HK",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "NHKGeneralTV.jp",
+      "name": "NHK総合テレビジョン",
+      "original_name": "NHK General TV",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8",
+          "quality": "1080i",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "YTSYamagataTV.jp",
+      "name": "YTS山形テレビ",
+      "original_name": "YTS Yamagata TV",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
+          "quality": "1080i",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "SakuranboTV.jp",
+      "name": "さくらんぼテレビ",
+      "original_name": "Sakuranbo TV",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8",
+          "quality": "1080i",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CartoonNetwork.jp",
+      "name": "カートゥーン ネットワーク",
+      "original_name": "Cartoon Network",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "streams": [
+        {
+          "url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ShopChannel.jp",
+      "name": "ショップチャンネル",
+      "original_name": "Shop Channel",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "shop"
+      ],
+      "streams": [
+        {
+          "url": "https://stream3.shopch.jp/HLS/master.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TVUYamagata.jp",
+      "name": "テレビユー山形",
+      "original_name": "TV-U Yamagata",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8",
+          "quality": "1080i",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TVAsahi.jp",
+      "name": "テレビ朝日",
+      "original_name": "TV Asahi",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://tvasahi.mov3.co/hls/tvasahi.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TVTokyo.jp",
+      "name": "テレビ東京",
+      "original_name": "TV Tokyo",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "DisneyChannel.jp",
+      "name": "ディズニー・チャンネル",
+      "original_name": "Disney Channel",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "kids"
+      ],
+      "streams": [
+        {
+          "url": "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "FujiTV.jp",
+      "name": "フジテレビ",
+      "original_name": "Fuji TV",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "NipponTV.jp",
+      "name": "日本テレビ",
+      "original_name": "Nippon TV",
+      "country": "JP",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://ntv5.mov3.co/hls/ntv.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLCGDTV.kr",
+      "name": "G1放送",
+      "original_name": "HLCG-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8",
+          "quality": "360p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLAODTV.kr",
+      "name": "MBC忠北",
+      "original_name": "HLAO-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "MBCGyeongnamTV.kr",
+      "name": "MBC慶南",
+      "original_name": "MBC Gyeongnam TV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://624a79c87201d.streamlock.net/MBCTV/TV1.stream/playlist.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLAQDTV.kr",
+      "name": "MBC江原嶺東",
+      "original_name": "HLAQ-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://123.254.93.7:1935/tvlive/livestream2/playlist.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLDHDTV.kr",
+      "name": "光州放送",
+      "original_name": "HLDH-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLCNDTV.kr",
+      "name": "光州文化放送",
+      "original_name": "HLCN-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLDQDTV.kr",
+      "name": "全州放送",
+      "original_name": "HLDQ-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8",
+          "quality": "406p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLCXDTV.kr",
+      "name": "全州文化放送",
+      "original_name": "HLCX-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://5ee9633b25727.streamlock.net/jmbc_tv/_definst_/jmbc_tv.stream/playlist.m3u8",
+          "quality": "450p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "KTV.kr",
+      "name": "國民放送",
+      "original_name": "KTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "legislative",
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLCQDTV.kr",
+      "name": "大田文化放送",
+      "original_name": "HLCQ-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLCTDTV.kr",
+      "name": "大邱文化放送",
+      "original_name": "HLCT-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8",
+          "quality": "480p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLAWDTV.kr",
+      "name": "安東文化放送",
+      "original_name": "HLAW-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://andong.webcasting.co.kr/live/mbc/playlist.m3u8",
+          "quality": "360p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLANDTV.kr",
+      "name": "春川文化放送",
+      "original_name": "HLAN-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8",
+          "quality": "480p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLAMDTV.kr",
+      "name": "木浦文化放送",
+      "original_name": "HLAM-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLDEDTV.kr",
+      "name": "株式會社 大邱放送",
+      "original_name": "HLDE-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://203.251.91.122:1935/on-air-Backup/tv/playlist.m3u8",
+          "quality": "540p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLDGDTV.kr",
+      "name": "株式會社 釜山放送",
+      "original_name": "HLDG-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLDRDTV.kr",
+      "name": "淸州放送",
+      "original_name": "HLDR-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://1.222.207.80:1935/live/cjbtv/playlist.m3u8",
+          "quality": "540p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLKJDTV.kr",
+      "name": "濟州放送",
+      "original_name": "HLKJ-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://123.140.197.22/stream/1/play.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLAJDTV.kr",
+      "name": "濟州文化放送",
+      "original_name": "HLAJ-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8",
+          "quality": "352p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLDPDTV.kr",
+      "name": "蔚山放送",
+      "original_name": "HLDP-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8",
+          "quality": "540p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLKUDTV.kr",
+      "name": "釜山文化放送",
+      "original_name": "HLKU-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8",
+          "quality": "360p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HLATDTV.kr",
+      "name": "麗水文化放送",
+      "original_name": "HLAT-DTV",
+      "country": "KR",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TDMOuMun.mo",
+      "name": "澳視澳門",
+      "original_name": "TDM Ou Mun",
+      "country": "MO",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://61.244.22.4/ch1/ch1.live/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://live3.tdm.com.mo/ch1/ch1.live/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TDMMacauSatellite.mo",
+      "name": "澳門-MACAU",
+      "original_name": "TDM-Macau Satellite",
+      "country": "MO",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TDMEntertainment.mo",
+      "name": "澳門綜藝",
+      "original_name": "TDM Entertainment",
+      "country": "MO",
+      "languages": [],
+      "categories": [
+        "entertainment"
+      ],
+      "streams": [
+        {
+          "url": "https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TDMInformation.mo",
+      "name": "澳門資訊頻道",
+      "original_name": "TDM Information",
+      "country": "MO",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TDMSports.mo",
+      "name": "澳門體育頻道",
+      "original_name": "TDM Sports",
+      "country": "MO",
+      "languages": [],
+      "categories": [
+        "sports"
+      ],
+      "streams": [
+        {
+          "url": "https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "Channel8.sg",
+      "name": "8頻道",
+      "original_name": "Channel 8",
+      "country": "SG",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://cdn.qd.je/163189/ch8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "ChannelU.sg",
+      "name": "U頻道",
+      "original_name": "Channel U",
+      "country": "SG",
+      "languages": [],
+      "categories": [
+        "entertainment"
+      ],
+      "streams": [
+        {
+          "url": "https://cdn.qd.je/163189/chu",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "AnimaxAsia.sg",
+      "name": "アニマックス",
+      "original_name": "Animax Asia",
+      "country": "SG",
+      "languages": [],
+      "categories": [
+        "animation"
+      ],
+      "streams": [
+        {
+          "url": "http://125.227.210.55:3056/VideoInput/play.ts",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        },
+        {
+          "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CGNTVChinese.tw",
+      "name": "CGN中文台",
+      "original_name": "CGNTV Chinese",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "streams": [
+        {
+          "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "MOMOTV.tw",
+      "name": "MOMO購物台",
+      "original_name": "MOMO TV",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "shop"
+      ],
+      "streams": [
+        {
+          "url": "http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8",
+          "quality": "1080p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CTiVariety.tw",
+      "name": "中天綜合台",
+      "original_name": "CTi Variety",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://23.237.10.66:16372",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "IndigenousTV.tw",
+      "name": "原住民族電視台",
+      "original_name": "Indigenous TV",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "culture"
+      ],
+      "streams": [
+        {
+          "url": "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "TTV.tw",
+      "name": "台视",
+      "original_name": "TTV",
+      "country": "TW",
+      "languages": [],
+      "categories": [],
+      "streams": [
+        {
+          "url": "http://162.19.247.76:22222/live/taishi/index.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "DaAi1.tw",
+      "name": "大愛電視",
+      "original_name": "DaAi 1",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "https://pulltv1.wanfudaluye.com/live/tv1.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "Good2.tw",
+      "name": "好消息電視台",
+      "original_name": "Good 2",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "religious"
+      ],
+      "streams": [
+        {
+          "url": "https://live.streamingfast.net/osmflivech2.m3u8",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "HakkaTV.tw",
+      "name": "客家電視台",
+      "original_name": "Hakka TV",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "culture"
+      ],
+      "streams": [
+        {
+          "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "FTV.tw",
+      "name": "民視",
+      "original_name": "FTV",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://seb.sason.top/ptv/ftv.php?id=ms",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "FTVOne.tw",
+      "name": "民視第一台",
+      "original_name": "FTV One",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "general"
+      ],
+      "streams": [
+        {
+          "url": "http://seb.sason.top/ptv/ftv.php?id=dy",
+          "quality": "720p",
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    },
+    {
+      "id": "CTSNews.tw",
+      "name": "華視新聞資訊台",
+      "original_name": "CTS News",
+      "country": "TW",
+      "languages": [],
+      "categories": [
+        "news"
+      ],
+      "streams": [
+        {
+          "url": "http://seb.sason.top/sc/hsxw_fhd.m3u8",
+          "quality": null,
+          "status": null,
+          "updated_at": null
+        }
+      ]
+    }
+  ]
+}

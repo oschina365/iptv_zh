@@ -1,0 +1,14 @@
+{
+  "source": "https://iptv-org.github.io/api",
+  "language_codes": [
+    "zho",
+    "jpn"
+  ],
+  "include_cjk_alias_when_language_metadata_missing": true,
+  "output": {
+    "m3u": "output/channels-zh-ja.m3u",
+    "json": "output/channels-zh-ja.json"
+  },
+  "schedule": "daily",
+  "note": "此配置文件用于说明；脚本当前的筛选常量位于 update_playlist.py 顶部。"
+}

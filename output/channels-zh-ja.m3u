@@ -1,0 +1,523 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn" group-title="CN · Kids" tvg-country="CN",BRTV 卡酷少儿
+http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+#EXTINF:-1 tvg-id="CCTV1.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-1 综合
+http://198.204.240.250:82/live/cctv1.m3u8
+#EXTINF:-1 tvg-id="CCTV1.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-1 综合
+http://69.30.245.50/live/cctv1.m3u8
+#EXTINF:-1 tvg-id="CCTV1.cn" group-title="CN · General" tvg-country="CN" tvg-quality="720p",CCTV-1 综合
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-id="CCTV1.cn" group-title="CN · General" tvg-country="CN",CCTV-1 综合
+https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
+#EXTINF:-1 tvg-id="CCTV10.cn" group-title="CN · Education" tvg-country="CN" tvg-quality="720p",CCTV-10 科教
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 tvg-id="CCTV10.cn" group-title="CN · Education" tvg-country="CN" tvg-quality="576i",CCTV-10 科教
+https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
+#EXTINF:-1 tvg-id="CCTV11.cn" group-title="CN · Music" tvg-country="CN" tvg-quality="720p",CCTV-11 戏曲
+http://74.91.26.218:82/live/cctv11hd.m3u8
+#EXTINF:-1 tvg-id="CCTV12.cn" group-title="CN · Lifestyle" tvg-country="CN" tvg-quality="720p",CCTV-12 社会与法
+http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="720p",CCTV-13 新闻
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",CCTV-13 新闻
+http://go.bkpcp.top/mg/cctv13
+#EXTINF:-1 tvg-id="CCTV14.cn" group-title="CN · Kids" tvg-country="CN" tvg-quality="1080p",CCTV-14 少儿
+http://74.91.26.218:82/live/cctv14hd.m3u8
+#EXTINF:-1 tvg-id="CCTV15.cn" group-title="CN · Music" tvg-country="CN" tvg-quality="720p",CCTV-15 音乐
+http://74.91.26.218:82/live/cctv15hd.m3u8
+#EXTINF:-1 tvg-id="CCTV16.cn" group-title="CN · Sports" tvg-country="CN" tvg-quality="1080p",CCTV-16 奥林匹克
+http://74.91.26.218:82/live/cctv16hd.m3u8
+#EXTINF:-1 tvg-id="CCTV17.cn" group-title="CN · Outdoor" tvg-country="CN" tvg-quality="1080p",CCTV-17 农业农村
+http://74.91.26.218:82/live/cctv17hd.m3u8
+#EXTINF:-1 tvg-id="CCTV2.cn" group-title="CN · Business" tvg-country="CN" tvg-quality="720p",CCTV-2 财经
+http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-id="CCTV3.cn" group-title="CN · Entertainment" tvg-country="CN" tvg-quality="720p",CCTV-3 综艺
+http://74.91.26.218:82/live/cctv3hd.m3u8
+#EXTINF:-1 tvg-id="CCTV4Asia.cn" group-title="CN · General" tvg-country="CN" tvg-quality="720p",CCTV-4 中文国际亚洲
+http://74.91.26.218:82/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-id="CCTV4Europe.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际欧洲
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV4Europe.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际欧洲
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际美洲
+https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV4K.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-4K 超高清
+http://198.204.240.250:82/live/cctv4k.m3u8
+#EXTINF:-1 tvg-id="CCTV5Plus.cn" group-title="CN · Sports" tvg-country="CN",CCTV-5+ 体育赛事
+https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8
+#EXTINF:-1 tvg-id="CCTV5Plus.cn" group-title="CN · Sports" tvg-country="CN" tvg-quality="1080p",CCTV-5+ 体育赛事
+https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+#EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
+http://198.204.240.250:82/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
+http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN",CCTV-6 电影
+https://live.eac-news.com/CCTV/streams/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV7.cn" group-title="CN · Education" tvg-country="CN" tvg-quality="720p",CCTV-7 国防军事
+http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 tvg-id="CCTV8.cn" group-title="CN · Culture" tvg-country="CN" tvg-quality="720p",CCTV-8 电视剧
+http://74.91.26.218:82/live/cctv8hd.m3u8
+#EXTINF:-1 tvg-id="CCTV8K.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-8K 超高清
+http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 tvg-id="CCTV9.cn" group-title="CN · Documentary" tvg-country="CN" tvg-quality="576i",CCTV-9 纪录
+https://xykt-fix.github.io/Y77.m3u8
+#EXTINF:-1 tvg-id="CCTVWorldGeography.cn" group-title="CN · Education" tvg-country="CN" tvg-quality="1080p",CCTV-世界地理
+http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVWeaponTechnology.cn" group-title="CN · Documentary" tvg-country="CN" tvg-quality="1080p",CCTV-兵器科技
+http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVHealth.cn" group-title="CN · Lifestyle" tvg-country="CN" tvg-quality="1080p",CCTV-卫生健康
+http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVBilliards.cn" group-title="CN · Sports" tvg-country="CN" tvg-quality="1080p",CCTV-央视台球
+http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVCultureofQuality.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-央视文化精品
+http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVWomensFashion.cn" group-title="CN · Lifestyle" tvg-country="CN" tvg-quality="576p",CCTV-女性时尚
+http://223.110.245.169/PLTV/4/224/3221227026/index.m3u8
+#EXTINF:-1 tvg-id="CCTVWomensFashion.cn" group-title="CN · Lifestyle" tvg-country="CN" tvg-quality="1080p",CCTV-女性时尚
+http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn" group-title="CN · Classic" tvg-country="CN" tvg-quality="1080p",CCTV-怀旧剧场
+http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-第一剧场
+http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVStormTheater.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-风云剧场
+http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVStormFootball.cn" group-title="CN · Sports" tvg-country="CN" tvg-quality="1080p",CCTV-风云足球
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVStormMusic.cn" group-title="CN · Music" tvg-country="CN" tvg-quality="1080p",CCTV-风云音乐
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVGolfTennis.cn" group-title="CN · Sports" tvg-country="CN" tvg-quality="1080p",CCTV-高尔夫·网球
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CHCAction.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CHC动作电影
+http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
+#EXTINF:-1 tvg-id="CHCHomeTheater.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CHC家庭影院
+http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
+#EXTINF:-1 tvg-id="VoATVChina.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",VOA美国之音
+https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+#EXTINF:-1 tvg-id="DragonTVInternational.cn" group-title="CN · General" tvg-country="CN" tvg-quality="480p",东方卫视国际
+https://op-group1-swiftservesd-1.dens.tv/s/s29/index.m3u8
+#EXTINF:-1 tvg-id="DragonTVInternational.cn" group-title="CN · General" tvg-country="CN",东方卫视国际
+https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
+#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",东莞广播电视台
+http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
+#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",东莞广播电视台
+https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
+#EXTINF:-1 tvg-id="CETV1.cn" group-title="CN · Education" tvg-country="CN" tvg-quality="576p",中国教育电视台
+http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
+#EXTINF:-1 tvg-id="CETV2.cn" group-title="CN · Education" tvg-country="CN" tvg-quality="576p",中国教育电视台
+http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
+#EXTINF:-1 tvg-id="ChinaWeatherChannel.cn" group-title="CN · Weather" tvg-country="CN" tvg-quality="576p",中国气象频道
+http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8
+#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
+http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
+#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
+http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
+#EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn" group-title="CN · Documentary" tvg-country="CN" tvg-quality="576p",中央新影-发现之旅
+http://125.210.152.18:9090/live/FXZL_750.m3u8
+#EXTINF:-1 tvg-id="JilinRuralChannel.cn" group-title="CN · Lifestyle" tvg-country="CN",乡村频道
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",云南卫视
+http://183.207.248.71/cntv/live1/yunnanstv/yunnanstv
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",云南卫视
+http://183.207.248.71/gitv/live1/G_YUNNAN/G_YUNNAN
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",云南卫视
+http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225591/index.m3u8
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",云南卫视
+http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221225838/index.m3u8
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",云南卫视
+http://223.110.245.173/PLTV/4/224/3221225838/index.m3u8
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",云南卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN",云南卫视
+https://h5cul1yar48um3t.wcetv.com/hls/yunnantv.m3u8
+#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",云南卫视
+https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8
+#EXTINF:-1 tvg-id="QTV4.cn" group-title="CN · General" tvg-country="CN",休闲资讯频道
+http://119.166.53.110:85/tsfile/live/1004_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="QTV4.cn" group-title="CN · General" tvg-country="CN",休闲资讯频道
+http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8
+#EXTINF:-1 tvg-id="JiangxiPublicAgricultureChannel.cn" group-title="CN · General" tvg-country="CN",公共·农业频道
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8
+#EXTINF:-1 tvg-id="BingtuanSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="540p",兵团卫视
+http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV.cn" group-title="CN · General" tvg-country="CN",内蒙古广播电视台
+http://1.24.190.98:10080/hls/39/index.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV.cn" group-title="CN · General" tvg-country="CN",内蒙古广播电视台
+http://110.19.156.172:9901/tsfile/live/1003_1.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",内蒙古广播电视台
+http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221225836/index.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080i",内蒙古广播电视台
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="960p",内蒙古广播电视台
+https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+#EXTINF:-1 tvg-id="LiangshanTV.cn" group-title="CN · General" tvg-country="CN",凉山彝语频道
+http://118.122.2.29:9999/hls/47/index.m3u8
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",北京卫视
+http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",北京卫视
+http://go.bkpcp.top/mg/bjws
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn" group-title="CN · General" tvg-country="CN",北京卫视
+http://ivi.bupt.edu.cn/hls/btv1.m3u8
+#EXTINF:-1 tvg-id="NingxiaSatelliteChannel.cn" group-title="CN · Entertainment" tvg-country="CN" tvg-quality="540p",卫视频道
+http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8
+#EXTINF:-1 tvg-id="NingxiaSatelliteChannel.cn" group-title="CN · Entertainment" tvg-country="CN" tvg-quality="576p",卫视频道
+http://117.169.120.140:8080/live/ningxiastv/.m3u8
+#EXTINF:-1 tvg-id="NingxiaSatelliteChannel.cn" group-title="CN · Entertainment" tvg-country="CN" tvg-quality="576p",卫视频道
+http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8
+#EXTINF:-1 tvg-id="NingxiaSatelliteChannel.cn" group-title="CN · Entertainment" tvg-country="CN" tvg-quality="576p",卫视频道
+http://183.207.248.71/gitv/live1/G_NINGXIA/G_NINGXIA
+#EXTINF:-1 tvg-id="NingxiaSatelliteChannel.cn" group-title="CN · Entertainment" tvg-country="CN" tvg-quality="576p",卫视频道
+http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8
+#EXTINF:-1 tvg-id="NingxiaSatelliteChannel.cn" group-title="CN · Entertainment" tvg-country="CN" tvg-quality="576p",卫视频道
+http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
+#EXTINF:-1 tvg-id="SipingTV.cn" group-title="CN · General" tvg-country="CN",四平广播电视台
+http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+#EXTINF:-1 tvg-id="AnhuiTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",安徽卫视
+https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+#EXTINF:-1 tvg-id="AnshunComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",安顺新闻综合频道
+https://hplayer1.juyun.tv/camera/154379194.m3u8
+#EXTINF:-1 tvg-id="JiangxiChildrensChannel.cn" group-title="CN · Kids" tvg-country="CN",少儿频道
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8
+#EXTINF:-1 tvg-id="ShandongSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="720p",山东卫视
+http://125.210.152.18:9090/live/SDWSHD_H265.m3u8
+#EXTINF:-1 tvg-id="KangbaTV.cn" group-title="CN · General" tvg-country="CN",康巴卫视
+http://110.185.237.164:8888/hls/30/index.m3u8
+#EXTINF:-1 tvg-id="JiangxiMovieChannel.cn" group-title="CN · Movies" tvg-country="CN",影视·旅游频道
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8
+#EXTINF:-1 tvg-id="QTV3.cn" group-title="CN · Movies" tvg-country="CN",影视频道
+http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="QTV3.cn" group-title="CN · Movies" tvg-country="CN",影视频道
+http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8
+#EXTINF:-1 tvg-id="JilinMovieChannel.cn" group-title="CN · Movies" tvg-country="CN",影视频道
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn" group-title="CN · Culture" tvg-country="CN",文旅频道
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 tvg-id="QTV1.cn" group-title="CN · News" tvg-country="CN",新闻综合频道
+http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn" group-title="CN · News" tvg-country="CN",新闻综合频道
+http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:-1 tvg-id="QTV1.cn" group-title="CN · News" tvg-country="CN",新闻综合频道
+http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
+#EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",新闻综合频道
+https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 tvg-id="NanchangNewsGeneralistChannel.cn" group-title="CN · General" tvg-country="CN",新闻综合频道
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8
+#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",新闻综合频道
+https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",新闻综合频道
+https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
+#EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn" group-title="CN · News" tvg-country="CN",新闻频道
+http://hwapi.yntv.net/ew265l/848y54.m3u8
+#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn" group-title="CN · Travel" tvg-country="CN",旅游生活频道
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn" group-title="CN · General" tvg-country="CN",汉语综合频道
+https://srs.iybtv.cn/video/YBTV11/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuSportsLeisureChannel.cn" group-title="CN · Sports" tvg-country="CN" tvg-quality="576p",江苏体育休闲频道
+http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY
+#EXTINF:-1 tvg-id="JiangsuSportsLeisureChannel.cn" group-title="CN · Sports" tvg-country="CN" tvg-quality="576p",江苏体育休闲频道
+http://183.207.249.12/PLTV/4/224/3221225935/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuSportsLeisureChannel.cn" group-title="CN · Sports" tvg-country="CN" tvg-quality="576p",江苏体育休闲频道
+http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225935/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",江苏公共新闻
+http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG
+#EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn" group-title="CN · General" tvg-country="CN",江苏公共新闻
+https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://117.169.120.140:8080/live/hdjiangsustv/.m3u8
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://183.207.248.71/cntv/live1/HD-2500k-1080P-jiangsustv/HD-2500k-1080P-jiangsustv
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://183.207.248.71/cntv/live1/jiangsustv/jiangsustv
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",江苏卫视
+http://183.207.248.71/gitv/live1/JSWS-HD/JSWS-HD
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://183.207.249.34/PLTV/4/224/3221227402/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",江苏卫视
+http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuCityChannel.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",江苏城市频道
+http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS
+#EXTINF:-1 tvg-id="JiangsuCityChannel.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",江苏城市频道
+http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221225929/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuMovieChannel.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="576p",江苏影视频道
+http://183.207.248.71/gitv/live1/G_JSYS/G_JSYS
+#EXTINF:-1 tvg-id="JiangsuMovieChannel.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="576p",江苏影视频道
+http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuEducationalChannel.cn" group-title="CN · Education" tvg-country="CN" tvg-quality="576p",江苏教育频道
+http://183.207.248.71/gitv/live1/G_JSJY/G_JSJY
+#EXTINF:-1 tvg-id="JiangsuEducationalChannel.cn" group-title="CN · Education" tvg-country="CN" tvg-quality="576p",江苏教育频道
+http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8
+#EXTINF:-1 tvg-id="JiangsuVarietyChannel.cn" group-title="CN · Entertainment" tvg-country="CN" tvg-quality="576p",江苏综艺频道
+http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY
+#EXTINF:-1 tvg-id="HebeiTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="2160p",河北电视台
+https://event.pull.hebtv.com/live/live101.m3u8
+#EXTINF:-1 tvg-id="HebeiTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="540p",河北电视台
+https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://112.25.48.68/live/program/live/zjwshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://183.207.248.71/cntv/live1/HD-2500k-1080P-zhejiangstv/HD-2500k-1080P-zhejiangstv
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://183.207.248.71/cntv/live1/zhejiangstv/zhejiangstv
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",浙江卫视
+http://183.207.248.71/gitv/live1/G_ZHEJIANG/G_ZHEJIANG
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://183.207.249.34/PLTV/4/224/3221227393/index.m3u8
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://223.110.243.173/PLTV/3/224/3221227215/index.m3u8
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227483/index.m3u8
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221227393/index.m3u8
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://223.110.254.210:6610/cntv/live1/zhejiangstv/zhejiangstv/1.m3u8
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",浙江卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://112.25.48.68/live/program/live/szwshd/4000000/mnf.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://117.169.120.140:8080/live/hdshenzhenstv/.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://183.207.248.71/cntv/live1/HD-2500k-1080P-shenzhenstv/HD-2500k-1080P-shenzhenstv
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://39.134.115.163:8080/PLTV/88888910/224/3221225741/index.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",深圳卫视
+http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8
+#EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="2160p",深圳卫视
+https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8
+#EXTINF:-1 tvg-id="HunanEconomyChannel.cn" group-title="CN · General" tvg-country="CN",湖南经视
+https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+#EXTINF:-1 tvg-id="ChuzhouPublicChannel.cn" group-title="CN · General" tvg-country="CN" tvg-quality="400p",滁州市广播电视台 公共频道
+http://live.cztv.cc:85/live/ggpd.m3u8
+#EXTINF:-1 tvg-id="ChuzhouNewsChannel.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",滁州市广播电视台 新闻综合频道
+http://live.cztv.cc:85/live/xwpd.m3u8
+#EXTINF:-1 tvg-id="ChuzhouScienceEducationChannel.cn" group-title="CN · Science" tvg-country="CN" tvg-quality="400p",滁州市广播电视台 科教频道
+http://live.cztv.cc:85/live/sjpd.m3u8
+#EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn" group-title="CN · General" tvg-country="CN",潮州公共
+http://113.64.146.48:1688/hls/4/index.m3u8
+#EXTINF:-1 tvg-id="QTV2.cn" group-title="CN · Lifestyle" tvg-country="CN",生活服务频道
+http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
+#EXTINF:-1 tvg-id="JilinLifestyleChannel.cn" group-title="CN · Lifestyle" tvg-country="CN",生活频道
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
+#EXTINF:-1 tvg-id="BaichengTV.cn" group-title="CN · General" tvg-country="CN",白城新闻综合频道
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-id="FujianComprehensiveChannel.cn" group-title="CN · General" tvg-country="CN",福建综合频道
+http://120.39.52.202:5140/福建综合
+#EXTINF:-1 tvg-id="DocumentaryHumanitiesChannel.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",纪实人文频道
+http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
+#EXTINF:-1 tvg-id="JiangxiEconomyLifeChannel.cn" group-title="CN · Business" tvg-country="CN",经济生活频道
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8
+#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn" group-title="CN · General" tvg-country="CN",综合频道
+https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+#EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn" group-title="CN · General" tvg-country="CN",综艺旅游频道
+http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="TonghuaTV.cn" group-title="CN · News" tvg-country="CN",通化县广播电视台
+http://139.211.217.79:9004/hls/75/index.m3u8
+#EXTINF:-1 tvg-id="TonghuaTV.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",通化县广播电视台
+http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-id="TonghuaTV.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",通化县广播电视台
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-id="QTV5.cn" group-title="CN · General" tvg-country="CN",都市频道
+http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
+#EXTINF:-1 tvg-id="JilinCityChannel.cn" group-title="CN · Lifestyle" tvg-country="CN",都市频道
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
+#EXTINF:-1 tvg-id="JiangxiCityChannel.cn" group-title="CN · General" tvg-country="CN",都市频道
+https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8
+#EXTINF:-1 tvg-id="HunanWomensChannel.cn" group-title="CN · Lifestyle" tvg-country="CN",长沙女性频道
+http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8
+#EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn" group-title="CN · Legislative" tvg-country="CN",长沙政法频道
+http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
+#EXTINF:-1 tvg-id="HunanNewsChannel.cn" group-title="CN · News" tvg-country="CN",长沙新闻频道
+http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
+#EXTINF:-1 tvg-id="QTV6.cn" group-title="CN · Lifestyle" tvg-country="CN",青少旅游频道
+http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="QTV6.cn" group-title="CN · Lifestyle" tvg-country="CN",青少旅游频道
+http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
+#EXTINF:-1 tvg-id="BreadTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="720p",面包台
+https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
+#EXTINF:-1 tvg-id="FengshangShoppingChannel.cn" group-title="CN · Shop" tvg-country="CN" tvg-quality="1080p",风尚购物
+http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
+#EXTINF:-1 tvg-id="HeilongjiangTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",黑龙江电视台
+http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG
+#EXTINF:-1 tvg-id="HeilongjiangTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",黑龙江电视台
+http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8
+#EXTINF:-1 tvg-id="HOYInfotainment.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",HOY 資訊台
+https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
+#EXTINF:-1 tvg-id="Jade.hk" group-title="HK · Entertainment" tvg-country="HK" tvg-quality="1080p",TVB翡翠台
+http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
+#EXTINF:-1 tvg-id="AsianDrama.hk" group-title="HK · Entertainment" tvg-country="HK" tvg-quality="1080p",亞洲劇台
+http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
+#EXTINF:-1 tvg-id="CelestialMovies.hk" group-title="HK · Movies" tvg-country="HK" tvg-quality="576i",天映频道
+http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
+#EXTINF:-1 tvg-id="RTHKTV31.hk" group-title="HK · General" tvg-country="HK" tvg-quality="360p",港台電視31
+https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV31.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",港台電視31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV32.hk" group-title="HK · General" tvg-country="HK" tvg-quality="360p",港台電視32
+https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV32.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",港台電視32
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV33.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",港台電視33
+https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV34.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",港台電視34
+https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV35.hk" group-title="HK · News" tvg-country="HK" tvg-quality="1080p",港台電視35
+https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
+#EXTINF:-1 tvg-id="MeiAhMovieChannel.hk" group-title="HK · Movies" tvg-country="HK" tvg-quality="1080p",美亞電影台
+http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8
+#EXTINF:-1 tvg-id="MeiAhMovieChannel.hk" group-title="HK · Movies" tvg-country="HK" tvg-quality="1080p",美亞電影台
+http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
+#EXTINF:-1 tvg-id="MeiAhMovieChannel.hk" group-title="HK · Movies" tvg-country="HK" tvg-quality="1080p",美亞電影台
+http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8
+#EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk" group-title="HK · Business" tvg-country="HK" tvg-quality="1080p",香港國際財經台
+https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
+#EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk" group-title="HK · Business" tvg-country="HK",香港國際財經台
+https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" group-title="HK · General" tvg-country="HK" tvg-quality="576p",鳳凰衛視中文台
+http://125.210.152.18:9090/live/FHZW_1200.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" group-title="HK · General" tvg-country="HK" tvg-quality="720p",鳳凰衛視中文台
+http://223.110.245.139/PLTV/3/224/3221226922/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" group-title="HK · General" tvg-country="HK" tvg-quality="720p",鳳凰衛視中文台
+http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" group-title="HK · General" tvg-country="HK" tvg-quality="720p",鳳凰衛視中文台
+http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" group-title="HK · News" tvg-country="HK" tvg-quality="576p",鳳凰衛視資訊台
+http://125.210.152.18:9090/live/FHZX_1200.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" group-title="HK · News" tvg-country="HK" tvg-quality="720p",鳳凰衛視資訊台
+http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" group-title="HK · News" tvg-country="HK" tvg-quality="720p",鳳凰衛視資訊台
+http://php.17186.eu.org/phtv/fhzx.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" group-title="HK · News" tvg-country="HK",鳳凰衛視資訊台
+https://op-group1-swiftservehd-1.dens.tv/s/s23/index.m3u8
+#EXTINF:-1 tvg-id="GoldenJade.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",黃金翡翠台
+http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
+#EXTINF:-1 tvg-id="NHKGeneralTV.jp" group-title="JP · General" tvg-country="JP" tvg-quality="1080i",NHK総合テレビジョン
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+#EXTINF:-1 tvg-id="YTSYamagataTV.jp" group-title="JP · General" tvg-country="JP" tvg-quality="1080i",YTS山形テレビ
+https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
+#EXTINF:-1 tvg-id="SakuranboTV.jp" group-title="JP · General" tvg-country="JP" tvg-quality="1080i",さくらんぼテレビ
+https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.jp" group-title="JP · Animation" tvg-country="JP",カートゥーン ネットワーク
+http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+#EXTINF:-1 tvg-id="ShopChannel.jp" group-title="JP · Shop" tvg-country="JP" tvg-quality="1080p",ショップチャンネル
+https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 tvg-id="TVUYamagata.jp" group-title="JP · General" tvg-country="JP" tvg-quality="1080i",テレビユー山形
+https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
+#EXTINF:-1 tvg-id="TVAsahi.jp" group-title="JP · General" tvg-country="JP",テレビ朝日
+https://tvasahi.mov3.co/hls/tvasahi.m3u8
+#EXTINF:-1 tvg-id="TVTokyo.jp" group-title="JP · General" tvg-country="JP",テレビ東京
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.jp" group-title="JP · Kids" tvg-country="JP",ディズニー・チャンネル
+http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+#EXTINF:-1 tvg-id="FujiTV.jp" group-title="JP · General" tvg-country="JP",フジテレビ
+https://fujitv4.mov3.co/hls/fujitv.m3u8
+#EXTINF:-1 tvg-id="NipponTV.jp" group-title="JP · General" tvg-country="JP",日本テレビ
+https://ntv5.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="360p",G1放送
+http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAODTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="720p",MBC忠北
+http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCGyeongnamTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="1080p",MBC慶南
+https://624a79c87201d.streamlock.net/MBCTV/TV1.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAQDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="1080p",MBC江原嶺東
+http://123.254.93.7:1935/tvlive/livestream2/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDHDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="1080p",光州放送
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCNDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="1080p",光州文化放送
+https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDQDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="406p",全州放送
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCXDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="450p",全州文化放送
+https://5ee9633b25727.streamlock.net/jmbc_tv/_definst_/jmbc_tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="KTV.kr" group-title="KR · Legislative" tvg-country="KR" tvg-quality="1080p",國民放送
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCQDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="720p",大田文化放送
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCTDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="480p",大邱文化放送
+https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAWDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="360p",安東文化放送
+http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
+#EXTINF:-1 tvg-id="HLANDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="480p",春川文化放送
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAMDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="720p",木浦文化放送
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDEDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="540p",株式會社 大邱放送
+http://203.251.91.122:1935/on-air-Backup/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDGDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="1080p",株式會社 釜山放送
+https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
+#EXTINF:-1 tvg-id="HLDRDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="540p",淸州放送
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLKJDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="720p",濟州放送
+http://123.140.197.22/stream/1/play.m3u8
+#EXTINF:-1 tvg-id="HLAJDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="352p",濟州文化放送
+https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
+#EXTINF:-1 tvg-id="HLDPDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="540p",蔚山放送
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1 tvg-id="HLKUDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="360p",釜山文化放送
+https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLATDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="1080p",麗水文化放送
+https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMOuMun.mo" group-title="MO · General" tvg-country="MO" tvg-quality="720p",澳視澳門
+http://61.244.22.4/ch1/ch1.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMOuMun.mo" group-title="MO · General" tvg-country="MO" tvg-quality="720p",澳視澳門
+https://live3.tdm.com.mo/ch1/ch1.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMMacauSatellite.mo" group-title="MO · General" tvg-country="MO" tvg-quality="720p",澳門-MACAU
+https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMEntertainment.mo" group-title="MO · Entertainment" tvg-country="MO" tvg-quality="720p",澳門綜藝
+https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMInformation.mo" group-title="MO · News" tvg-country="MO" tvg-quality="720p",澳門資訊頻道
+https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMSports.mo" group-title="MO · Sports" tvg-country="MO" tvg-quality="720p",澳門體育頻道
+https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel8.sg" group-title="SG · General" tvg-country="SG" tvg-quality="720p",8頻道
+https://cdn.qd.je/163189/ch8
+#EXTINF:-1 tvg-id="ChannelU.sg" group-title="SG · Entertainment" tvg-country="SG" tvg-quality="720p",U頻道
+https://cdn.qd.je/163189/chu
+#EXTINF:-1 tvg-id="AnimaxAsia.sg" group-title="SG · Animation" tvg-country="SG",アニマックス
+http://125.227.210.55:3056/VideoInput/play.ts
+#EXTINF:-1 tvg-id="AnimaxAsia.sg" group-title="SG · Animation" tvg-country="SG" tvg-quality="1080p",アニマックス
+https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="CGNTVChinese.tw" group-title="TW · Religious" tvg-country="TW" tvg-quality="1080p",CGN中文台
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="MOMOTV.tw" group-title="TW · Shop" tvg-country="TW" tvg-quality="1080p",MOMO購物台
+http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
+#EXTINF:-1 tvg-id="CTiVariety.tw" group-title="TW · General" tvg-country="TW" tvg-quality="720p",中天綜合台
+http://23.237.10.66:16372
+#EXTINF:-1 tvg-id="IndigenousTV.tw" group-title="TW · Culture" tvg-country="TW" tvg-quality="720p",原住民族電視台
+http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TTV.tw" group-title="TW · General" tvg-country="TW" tvg-quality="720p",台视
+http://162.19.247.76:22222/live/taishi/index.m3u8
+#EXTINF:-1 tvg-id="DaAi1.tw" group-title="TW · General" tvg-country="TW" tvg-quality="720p",大愛電視
+https://pulltv1.wanfudaluye.com/live/tv1.m3u8
+#EXTINF:-1 tvg-id="Good2.tw" group-title="TW · Religious" tvg-country="TW" tvg-quality="720p",好消息電視台
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-id="HakkaTV.tw" group-title="TW · Culture" tvg-country="TW",客家電視台
+https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+#EXTINF:-1 tvg-id="FTV.tw" group-title="TW · General" tvg-country="TW" tvg-quality="720p",民視
+http://seb.sason.top/ptv/ftv.php?id=ms
+#EXTINF:-1 tvg-id="FTVOne.tw" group-title="TW · General" tvg-country="TW" tvg-quality="720p",民視第一台
+http://seb.sason.top/ptv/ftv.php?id=dy
+#EXTINF:-1 tvg-id="CTSNews.tw" group-title="TW · News" tvg-country="TW",華視新聞資訊台
+http://seb.sason.top/sc/hsxw_fhd.m3u8
