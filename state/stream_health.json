@@ -1,0 +1,5667 @@
+{
+  "version": 1,
+  "updated_at_utc": "2026-12-01T02:05:03Z",
+  "streams": {
+    "http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8": {
+      "channel_id": "BRTVKakuChildrensChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://198.204.240.250:82/live/cctv1.m3u8": {
+      "channel_id": "CCTV1.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "invalid_playlist",
+      "last_http_status": 200,
+      "last_latency_ms": 2452,
+      "last_error": "response is not a valid M3U8 playlist",
+      "final_url": "http://69.30.245.50/live/cctv1.m3u8?app=wh18-403",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "invalid_playlist",
+          "status": 200,
+          "ms": 2452,
+          "error": "response is not a valid M3U8 playlist"
+        }
+      ]
+    },
+    "http://69.30.245.50/live/cctv1.m3u8": {
+      "channel_id": "CCTV1.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "invalid_playlist",
+      "last_http_status": 200,
+      "last_latency_ms": 1311,
+      "last_error": "response is not a valid M3U8 playlist",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "invalid_playlist",
+          "status": 200,
+          "ms": 1311,
+          "error": "response is not a valid M3U8 playlist"
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv1hd.m3u8": {
+      "channel_id": "CCTV1.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2545,
+      "last_error": null,
+      "final_url": "http://192.187.115.106:81/live/cctv1md.m3u8?tm=1796090635&key=4981387f4b69bf396cbf6d04633357ee",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2545,
+          "error": null
+        }
+      ]
+    },
+    "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8": {
+      "channel_id": "CCTV1.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 77,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 77,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv10hd.m3u8": {
+      "channel_id": "CCTV10.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2515,
+      "last_error": null,
+      "final_url": "http://63.141.239.226:81/live/cctv10md.m3u8?tm=1796090635&key=f36d49e2f9abf43242470639156b7ec4",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2515,
+          "error": null
+        }
+      ]
+    },
+    "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8": {
+      "channel_id": "CCTV10.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv11hd.m3u8": {
+      "channel_id": "CCTV11.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2592,
+      "last_error": null,
+      "final_url": "http://63.141.239.226:81/live/cctv11md.m3u8?tm=1796090635&key=1215309729a36497856af8a5a5cd433e",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2592,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv12hd.m3u8": {
+      "channel_id": "CCTV12.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2500,
+      "last_error": null,
+      "final_url": "http://74.91.26.218:81/live/cctv12md.m3u8?tm=1796090635&key=d4f5c8aee4d4a39b190a5fb2a6f8d77c",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2500,
+          "error": null
+        }
+      ]
+    },
+    "http://go.bkpcp.top/mg/cctv13": {
+      "channel_id": "CCTV13.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 5452,
+      "last_error": null,
+      "final_url": "http://live.enai1.cn/playlist/818.m3u8",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 5452,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv13hd.m3u8": {
+      "channel_id": "CCTV13.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2670,
+      "last_error": null,
+      "final_url": "http://192.187.115.106:81/live/cctv13md.m3u8?tm=1796090635&key=8886815ac8f4ed7a7872ca233b1f3140",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2670,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv14hd.m3u8": {
+      "channel_id": "CCTV14.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2500,
+      "last_error": null,
+      "final_url": "http://107.150.50.82:81/live/cctv14.m3u8?tm=1796090635&key=637bdef0185949fd4264e436fd865cbe",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2500,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv15hd.m3u8": {
+      "channel_id": "CCTV15.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2531,
+      "last_error": null,
+      "final_url": "http://107.150.50.82:81/live/cctv15.m3u8?tm=1796090635&key=17b8b766d15b6c0640aa016d6ebdc808",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2531,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv16hd.m3u8": {
+      "channel_id": "CCTV16.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "invalid_playlist",
+      "last_http_status": 200,
+      "last_latency_ms": 1265,
+      "last_error": "response is not a valid M3U8 playlist",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "invalid_playlist",
+          "status": 200,
+          "ms": 1265,
+          "error": "response is not a valid M3U8 playlist"
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv17hd.m3u8": {
+      "channel_id": "CCTV17.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2592,
+      "last_error": null,
+      "final_url": "http://107.150.50.82:81/live/cctv17.m3u8?tm=1796090635&key=bb0b201b744ff2689f49f737db35937e",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2592,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv2hd.m3u8": {
+      "channel_id": "CCTV2.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2452,
+      "last_error": null,
+      "final_url": "http://192.187.115.106:81/live/cctv2md.m3u8?tm=1796090635&key=63c6ce21a143b110104069dccfaa4b57",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2452,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv3hd.m3u8": {
+      "channel_id": "CCTV3.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2547,
+      "last_error": null,
+      "final_url": "http://63.141.239.226:81/live/cctv3md.m3u8?tm=1796090635&key=1434ab4627bc8c20e170f6914a2bb66b",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2547,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv4hd.m3u8": {
+      "channel_id": "CCTV4Asia.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2452,
+      "last_error": null,
+      "final_url": "http://192.187.115.106:81/live/cctv4md.m3u8?tm=1796090636&key=d92f0691003e20b8837c0fab6992c6ff",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2452,
+          "error": null
+        }
+      ]
+    },
+    "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8": {
+      "channel_id": "CCTV4Europe.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2328,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2328,
+          "error": null
+        }
+      ]
+    },
+    "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8": {
+      "channel_id": "CCTV4Europe.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 4500,
+      "last_error": null,
+      "final_url": "https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 4500,
+          "error": null
+        }
+      ]
+    },
+    "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8": {
+      "channel_id": "CCTV4America.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1983,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1983,
+          "error": null
+        }
+      ]
+    },
+    "http://198.204.240.250:82/live/cctv4k.m3u8": {
+      "channel_id": "CCTV4K.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "invalid_playlist",
+      "last_http_status": 200,
+      "last_latency_ms": 2500,
+      "last_error": "response is not a valid M3U8 playlist",
+      "final_url": "http://69.30.245.50/live/cctv4k.m3u8?app=wh18-403",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "invalid_playlist",
+          "status": 200,
+          "ms": 2500,
+          "error": "response is not a valid M3U8 playlist"
+        }
+      ]
+    },
+    "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p": {
+      "channel_id": "CCTV5Plus.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 3125,
+      "last_error": null,
+      "final_url": "https://cdn.qd.je/163189/cctv5p",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 3125,
+          "error": null
+        }
+      ]
+    },
+    "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8": {
+      "channel_id": "CCTV5Plus.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_500",
+      "last_http_status": 500,
+      "last_latency_ms": null,
+      "last_error": "HTTP 500",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_500",
+          "status": 500,
+          "ms": null,
+          "error": "HTTP 500"
+        }
+      ]
+    },
+    "http://198.204.240.250:82/live/cctv6.m3u8": {
+      "channel_id": "CCTV6.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 3750,
+      "last_error": null,
+      "final_url": "http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1796090638&jsbk=aff5b723ba7c49ee90d77fa61affb009&from=zbdq11",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 3750,
+          "error": null
+        }
+      ]
+    },
+    "http://69.30.245.50/live/cctv6.m3u8": {
+      "channel_id": "CCTV6.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2625,
+      "last_error": null,
+      "final_url": "http://204.12.241.18:82/live/cctv6md.m3u8?jsbt=1796090637&jsbk=fafae2c0706bb260bdf1ee5572fde9eb&from=zbdq11",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2625,
+          "error": null
+        }
+      ]
+    },
+    "https://live.eac-news.com/CCTV/streams/cctv6.m3u8": {
+      "channel_id": "CCTV6.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_500",
+      "last_http_status": 500,
+      "last_latency_ms": null,
+      "last_error": "HTTP 500",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_500",
+          "status": 500,
+          "ms": null,
+          "error": "HTTP 500"
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv7hd.m3u8": {
+      "channel_id": "CCTV7.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2609,
+      "last_error": null,
+      "final_url": "http://192.187.115.106:81/live/cctv7md.m3u8?tm=1796090637&key=e614c2d891f3e04ee47822a9ef72fe92",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2609,
+          "error": null
+        }
+      ]
+    },
+    "http://74.91.26.218:82/live/cctv8hd.m3u8": {
+      "channel_id": "CCTV8.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2563,
+      "last_error": null,
+      "final_url": "http://192.187.115.106:81/live/cctv8md.m3u8?tm=1796090637&key=e929500890fc748e8a21f143fca67005",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2563,
+          "error": null
+        }
+      ]
+    },
+    "http://192.151.150.154/live/cctv8k.m3u8": {
+      "channel_id": "CCTV8K.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2515,
+      "last_error": null,
+      "final_url": "http://173.208.212.130:82/live/cctv8k.m3u8?jsbt=1796090637&jsbk=dc2473c43263ca09e4374aca68e3b2ca&from=zbdq7",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2515,
+          "error": null
+        }
+      ]
+    },
+    "https://xykt-fix.github.io/Y77.m3u8": {
+      "channel_id": "CCTV9.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "variants_unreachable",
+      "last_http_status": 200,
+      "last_latency_ms": 1438,
+      "last_error": "none of the variant playlists responded: https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce046: [WinError 10054] 远程主机强迫关闭了一个现有的连接。; https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce0",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "variants_unreachable",
+          "status": 200,
+          "ms": 1438,
+          "error": "none of the variant playlists responded: https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce046: [WinError 10054] 远程主机强迫关闭了一个现有的连接。; https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce0"
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub": {
+      "channel_id": "CCTVWorldGeography.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2437,
+      "last_error": null,
+      "final_url": "http://173.208.212.130:82/live/sjdl.m3u8?jsbt=1796090638&jsbk=d094f5a30996589665b735184c931d36",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2437,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub": {
+      "channel_id": "CCTVWeaponTechnology.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2438,
+      "last_error": null,
+      "final_url": "http://173.208.212.130:82/live/gfjs.m3u8?jsbt=1796090638&jsbk=7db82534dd08e8d94ac68ef326b2ddbc",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2438,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub": {
+      "channel_id": "CCTVHealth.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2516,
+      "last_error": null,
+      "final_url": "http://107.150.39.250:82/live/wsjk.m3u8?jsbt=1796090639&jsbk=ff17d9f3becc9b647a168742a372e0fa",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2516,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub": {
+      "channel_id": "CCTVBilliards.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2436,
+      "last_error": null,
+      "final_url": "http://199.168.97.90:82/live/ystq.m3u8?jsbt=1796090639&jsbk=38666a8aba0c2883ce5e3caf561d9054",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2436,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub": {
+      "channel_id": "CCTVCultureofQuality.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2453,
+      "last_error": null,
+      "final_url": "http://107.150.39.250:82/live/ysjp.m3u8?jsbt=1796090639&jsbk=a98f5c446a1c8605c1330853ccdf63ef",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2453,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub": {
+      "channel_id": "CCTVWomensFashion.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2437,
+      "last_error": null,
+      "final_url": "http://173.208.212.130:82/live/nxss.m3u8?jsbt=1796090640&jsbk=28e511897b812ac142cd1962f251a57d",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2437,
+          "error": null
+        }
+      ]
+    },
+    "http://223.110.245.169/PLTV/4/224/3221227026/index.m3u8": {
+      "channel_id": "CCTVWomensFashion.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub": {
+      "channel_id": "CCTVNostalgiaTheater.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2437,
+      "last_error": null,
+      "final_url": "http://69.30.242.162:82/live/hjjc.m3u8?jsbt=1796090640&jsbk=89e7f73257c9344eefc04fa06ae5ca1f",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2437,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub": {
+      "channel_id": "CCTVTheFirstTheater.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2452,
+      "last_error": null,
+      "final_url": "http://107.150.55.138:82/live/dyjc.m3u8?jsbt=1796090640&jsbk=b5eec1107fd278af1033c434d37026ca",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2452,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub": {
+      "channel_id": "CCTVStormTheater.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2500,
+      "last_error": null,
+      "final_url": "http://107.150.55.138:82/live/fyjc.m3u8?jsbt=1796090640&jsbk=468ffdebf88547a376440542e51a7da1",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2500,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub": {
+      "channel_id": "CCTVStormFootball.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2453,
+      "last_error": null,
+      "final_url": "http://198.204.229.234:82/live/fyzq.m3u8?jsbt=1796090640&jsbk=c28ba80079876292ac467039d8553f19",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2453,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub": {
+      "channel_id": "CCTVStormMusic.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2562,
+      "last_error": null,
+      "final_url": "http://173.208.212.130:82/live/fyyy.m3u8?jsbt=1796090640&jsbk=a4e559c3cc633cba136656a45b7e05fc",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2562,
+          "error": null
+        }
+      ]
+    },
+    "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub": {
+      "channel_id": "CCTVGolfTennis.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2625,
+      "last_error": null,
+      "final_url": "http://204.12.207.154:82/live/gefwq.m3u8?jsbt=1796090641&jsbk=a4b4fe5c01ae7fd16365562e1a0230d7",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2625,
+          "error": null
+        }
+      ]
+    },
+    "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8": {
+      "channel_id": "CHCAction.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8": {
+      "channel_id": "CHCHomeTheater.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8": {
+      "channel_id": "VoATVChina.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1547,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1547,
+          "error": null
+        }
+      ]
+    },
+    "https://op-group1-swiftservesd-1.dens.tv/s/s29/index.m3u8": {
+      "channel_id": "DragonTVInternational.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "tls",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "tls",
+          "status": null,
+          "ms": null,
+          "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)"
+        }
+      ]
+    },
+    "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8": {
+      "channel_id": "DragonTVInternational.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_404",
+      "last_http_status": 404,
+      "last_latency_ms": null,
+      "last_error": "HTTP 404",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_404",
+          "status": 404,
+          "ms": null,
+          "error": "HTTP 404"
+        }
+      ]
+    },
+    "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv": {
+      "channel_id": "DongguanComprehensiveNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 125,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 125,
+          "error": null
+        }
+      ]
+    },
+    "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8": {
+      "channel_id": "DongguanComprehensiveNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 77,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 77,
+          "error": null
+        }
+      ]
+    },
+    "http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV": {
+      "channel_id": "CETV1.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV": {
+      "channel_id": "CETV2.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8": {
+      "channel_id": "ChinaWeatherChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8": {
+      "channel_id": "CNDFilmMiddleSchoolChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 108,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 108,
+          "error": null
+        }
+      ]
+    },
+    "http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=": {
+      "channel_id": "CNDFilmMiddleSchoolChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://125.210.152.18:9090/live/FXZL_750.m3u8": {
+      "channel_id": "CNDFilmDiscoveryChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8": {
+      "channel_id": "JilinRuralChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 125,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 125,
+          "error": null
+        }
+      ]
+    },
+    "https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8": {
+      "channel_id": "YunnanSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "http://183.207.248.71/cntv/live1/yunnanstv/yunnanstv": {
+      "channel_id": "YunnanSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_YUNNAN/G_YUNNAN": {
+      "channel_id": "YunnanSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225591/index.m3u8": {
+      "channel_id": "YunnanSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221225838/index.m3u8": {
+      "channel_id": "YunnanSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.173/PLTV/4/224/3221225838/index.m3u8": {
+      "channel_id": "YunnanSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8": {
+      "channel_id": "YunnanSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://h5cul1yar48um3t.wcetv.com/hls/yunnantv.m3u8": {
+      "channel_id": "YunnanSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1718,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1718,
+          "error": null
+        }
+      ]
+    },
+    "http://119.166.53.110:85/tsfile/live/1004_1.m3u8?authid=0&key=txiptv&playlive=1": {
+      "channel_id": "QTV4.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8": {
+      "channel_id": "QTV4.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 46,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 46,
+          "error": null
+        }
+      ]
+    },
+    "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8": {
+      "channel_id": "JiangxiPublicAgricultureChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8": {
+      "channel_id": "BingtuanSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8": {
+      "channel_id": "NeiMonggolTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 108,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 108,
+          "error": null
+        }
+      ]
+    },
+    "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8": {
+      "channel_id": "NeiMonggolTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221225836/index.m3u8": {
+      "channel_id": "NeiMonggolTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://1.24.190.98:10080/hls/39/index.m3u8": {
+      "channel_id": "NeiMonggolTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://110.19.156.172:9901/tsfile/live/1003_1.m3u8": {
+      "channel_id": "NeiMonggolTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://118.122.2.29:9999/hls/47/index.m3u8": {
+      "channel_id": "LiangshanTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8": {
+      "channel_id": "BeijingSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://go.bkpcp.top/mg/bjws": {
+      "channel_id": "BeijingSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 4811,
+      "last_error": null,
+      "final_url": "https://alicdn-hunan-live.5gtv.com.cn/live/CBN_XP_bjwsHD.m3u8?sourcenet=HUNAN&nonstr=0a19189a-454e-4a14-b936-994d40863e13&term=1796092907819&timestamp=1796089307819&sign=bf63d80d84811160fa720b5a67f2c7d7&t=1&v=126&auth_key=1796089308-0-0-5cc09cb164e3c8138deb168a5c482b6d",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 4811,
+          "error": null
+        }
+      ]
+    },
+    "http://ivi.bupt.edu.cn/hls/btv1.m3u8": {
+      "channel_id": "BeijingSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://117.169.120.140:8080/live/ningxiastv/.m3u8": {
+      "channel_id": "NingxiaSatelliteChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8": {
+      "channel_id": "NingxiaSatelliteChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_NINGXIA/G_NINGXIA": {
+      "channel_id": "NingxiaSatelliteChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8": {
+      "channel_id": "NingxiaSatelliteChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8": {
+      "channel_id": "NingxiaSatelliteChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8": {
+      "channel_id": "NingxiaSatelliteChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598": {
+      "channel_id": "SipingTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 93,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 93,
+          "error": null
+        }
+      ]
+    },
+    "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8": {
+      "channel_id": "AnhuiTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2093,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2093,
+          "error": null
+        }
+      ]
+    },
+    "https://hplayer1.juyun.tv/camera/154379194.m3u8": {
+      "channel_id": "AnshunComprehensiveNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "variants_unreachable",
+      "last_http_status": 200,
+      "last_latency_ms": 78,
+      "last_error": "none of the variant playlists responded: https://8cfc2af6a1d27ed5c668d9651c63e8c7.livehwc4.com/hplayer1.juyun.tv/camera/154379194.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=ad77446fdc788525a08b0ae27eb2a197: timeout",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "variants_unreachable",
+          "status": 200,
+          "ms": 78,
+          "error": "none of the variant playlists responded: https://8cfc2af6a1d27ed5c668d9651c63e8c7.livehwc4.com/hplayer1.juyun.tv/camera/154379194.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=ad77446fdc788525a08b0ae27eb2a197: timeout"
+        }
+      ]
+    },
+    "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8": {
+      "channel_id": "JiangxiChildrensChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://125.210.152.18:9090/live/SDWSHD_H265.m3u8": {
+      "channel_id": "ShandongSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://110.185.237.164:8888/hls/30/index.m3u8": {
+      "channel_id": "KangbaTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 63,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 63,
+          "error": null
+        }
+      ]
+    },
+    "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8": {
+      "channel_id": "JiangxiMovieChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1": {
+      "channel_id": "QTV3.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8": {
+      "channel_id": "QTV3.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 93,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 93,
+          "error": null
+        }
+      ]
+    },
+    "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8": {
+      "channel_id": "JilinMovieChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 125,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 125,
+          "error": null
+        }
+      ]
+    },
+    "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8": {
+      "channel_id": "LanzhouCultureTourismChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 532,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 532,
+          "error": null
+        }
+      ]
+    },
+    "http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1": {
+      "channel_id": "QTV1.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8": {
+      "channel_id": "QTV1.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 125,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 125,
+          "error": null
+        }
+      ]
+    },
+    "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8": {
+      "channel_id": "ChifengComprehensiveNewsChanel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 141,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 141,
+          "error": null
+        }
+      ]
+    },
+    "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8": {
+      "channel_id": "LanzhouComprehensiveNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 203,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 203,
+          "error": null
+        }
+      ]
+    },
+    "https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8": {
+      "channel_id": "NanchangNewsGeneralistChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594": {
+      "channel_id": "HarbinComprehensiveNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 250,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 250,
+          "error": null
+        }
+      ]
+    },
+    "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036": {
+      "channel_id": "JingmenComprehensiveNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 63,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 63,
+          "error": null
+        }
+      ]
+    },
+    "http://hwapi.yntv.net/ew265l/848y54.m3u8": {
+      "channel_id": "ChuxiongNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 157,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 157,
+          "error": null
+        }
+      ]
+    },
+    "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8": {
+      "channel_id": "YichangSanxiaTravelLifeChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 108,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 108,
+          "error": null
+        }
+      ]
+    },
+    "https://srs.iybtv.cn/video/YBTV11/index.m3u8": {
+      "channel_id": "YanbianCineseComprehensiveChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 234,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 234,
+          "error": null
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY": {
+      "channel_id": "JiangsuSportsLeisureChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.249.12/PLTV/4/224/3221225935/index.m3u8": {
+      "channel_id": "JiangsuSportsLeisureChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225935/index.m3u8": {
+      "channel_id": "JiangsuSportsLeisureChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG": {
+      "channel_id": "JiangsuPublicNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8": {
+      "channel_id": "JiangsuPublicNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 156,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 156,
+          "error": null
+        }
+      ]
+    },
+    "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://117.169.120.140:8080/live/hdjiangsustv/.m3u8": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/cntv/live1/HD-2500k-1080P-jiangsustv/HD-2500k-1080P-jiangsustv": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/cntv/live1/jiangsustv/jiangsustv": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.249.34/PLTV/4/224/3221227402/index.m3u8": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/JSWS-HD/JSWS-HD": {
+      "channel_id": "JiangsuSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS": {
+      "channel_id": "JiangsuCityChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221225929/index.m3u8": {
+      "channel_id": "JiangsuCityChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_JSYS/G_JSYS": {
+      "channel_id": "JiangsuMovieChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8": {
+      "channel_id": "JiangsuMovieChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_JSJY/G_JSJY": {
+      "channel_id": "JiangsuEducationalChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8": {
+      "channel_id": "JiangsuEducationalChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY": {
+      "channel_id": "JiangsuVarietyChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://event.pull.hebtv.com/live/live101.m3u8": {
+      "channel_id": "HebeiTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 141,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 141,
+          "error": null
+        }
+      ]
+    },
+    "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8": {
+      "channel_id": "HebeiTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1672,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1672,
+          "error": null
+        }
+      ]
+    },
+    "http://112.25.48.68/live/program/live/zjwshd/4000000/mnf.m3u8": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/cntv/live1/HD-2500k-1080P-zhejiangstv/HD-2500k-1080P-zhejiangstv": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/cntv/live1/zhejiangstv/zhejiangstv": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.249.34/PLTV/4/224/3221227393/index.m3u8": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.243.173/PLTV/3/224/3221227215/index.m3u8": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227483/index.m3u8": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221227393/index.m3u8": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.254.210:6610/cntv/live1/zhejiangstv/zhejiangstv/1.m3u8": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_ZHEJIANG/G_ZHEJIANG": {
+      "channel_id": "ZhejiangSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://112.25.48.68/live/program/live/szwshd/4000000/mnf.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://117.169.120.140:8080/live/hdshenzhenstv/.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shenzhenstv/HD-2500k-1080P-shenzhenstv": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225741/index.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8": {
+      "channel_id": "ShenzhenSatelliteTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8": {
+      "channel_id": "HunanEconomyChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 93,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 93,
+          "error": null
+        }
+      ]
+    },
+    "http://live.cztv.cc:85/live/ggpd.m3u8": {
+      "channel_id": "ChuzhouPublicChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://live.cztv.cc:85/live/xwpd.m3u8": {
+      "channel_id": "ChuzhouNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://live.cztv.cc:85/live/sjpd.m3u8": {
+      "channel_id": "ChuzhouScienceEducationChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://113.64.146.48:1688/hls/4/index.m3u8": {
+      "channel_id": "ChaozhouPublicChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 47,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 47,
+          "error": null
+        }
+      ]
+    },
+    "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8": {
+      "channel_id": "QTV2.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 77,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 77,
+          "error": null
+        }
+      ]
+    },
+    "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8": {
+      "channel_id": "JilinLifestyleChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 157,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 157,
+          "error": null
+        }
+      ]
+    },
+    "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8": {
+      "channel_id": "BaichengTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 172,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 172,
+          "error": null
+        }
+      ]
+    },
+    "http://120.39.52.202:5140/福建综合": {
+      "channel_id": "FujianComprehensiveChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "network",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 30-33: ordinal not in range(128)",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "network",
+          "status": null,
+          "ms": null,
+          "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 30-33: ordinal not in range(128)"
+        }
+      ]
+    },
+    "http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8": {
+      "channel_id": "DocumentaryHumanitiesChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8": {
+      "channel_id": "JiangxiEconomyLifeChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8": {
+      "channel_id": "YichangSanxiaGeneralChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 108,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 108,
+          "error": null
+        }
+      ]
+    },
+    "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1": {
+      "channel_id": "GuangxiVarietyTravelChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 63,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 63,
+          "error": null
+        }
+      ]
+    },
+    "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8": {
+      "channel_id": "TonghuaTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 93,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 93,
+          "error": null
+        }
+      ]
+    },
+    "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8": {
+      "channel_id": "TonghuaTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 125,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 125,
+          "error": null
+        }
+      ]
+    },
+    "http://139.211.217.79:9004/hls/75/index.m3u8": {
+      "channel_id": "TonghuaTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 108,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 108,
+          "error": null
+        }
+      ]
+    },
+    "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8": {
+      "channel_id": "QTV5.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 46,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 46,
+          "error": null
+        }
+      ]
+    },
+    "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8": {
+      "channel_id": "JilinCityChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 94,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 94,
+          "error": null
+        }
+      ]
+    },
+    "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8": {
+      "channel_id": "JiangxiCityChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8": {
+      "channel_id": "HunanWomensChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8": {
+      "channel_id": "HunanPoliticsLawChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8": {
+      "channel_id": "HunanNewsChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playlive=1": {
+      "channel_id": "QTV6.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8": {
+      "channel_id": "QTV6.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 77,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 77,
+          "error": null
+        }
+      ]
+    },
+    "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8": {
+      "channel_id": "BreadTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2172,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2172,
+          "error": null
+        }
+      ]
+    },
+    "http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw": {
+      "channel_id": "FengshangShoppingChannel.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8": {
+      "channel_id": "HeilongjiangTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG": {
+      "channel_id": "HeilongjiangTV.cn",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8": {
+      "channel_id": "HOYInfotainment.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8": {
+      "channel_id": "Jade.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8": {
+      "channel_id": "AsianDrama.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8": {
+      "channel_id": "CelestialMovies.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 401,
+      "last_latency_ms": null,
+      "last_error": "HTTP 401",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 401,
+          "ms": null,
+          "error": "HTTP 401"
+        }
+      ]
+    },
+    "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8": {
+      "channel_id": "RTHKTV31.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1531,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1531,
+          "error": null
+        }
+      ]
+    },
+    "https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8": {
+      "channel_id": "RTHKTV31.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 3155,
+      "last_error": null,
+      "final_url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 3155,
+          "error": null
+        }
+      ]
+    },
+    "https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8": {
+      "channel_id": "RTHKTV32.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/master.m3u8": {
+      "channel_id": "RTHKTV32.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8": {
+      "channel_id": "RTHKTV33.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8": {
+      "channel_id": "RTHKTV34.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8": {
+      "channel_id": "RTHKTV35.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8": {
+      "channel_id": "MeiAhMovieChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8": {
+      "channel_id": "MeiAhMovieChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8": {
+      "channel_id": "MeiAhMovieChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8": {
+      "channel_id": "HongKongInternationalBusinessChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8": {
+      "channel_id": "HongKongInternationalBusinessChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://223.110.245.139/PLTV/3/224/3221226922/index.m3u8": {
+      "channel_id": "PhoenixChineseChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8": {
+      "channel_id": "PhoenixChineseChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8": {
+      "channel_id": "PhoenixChineseChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://125.210.152.18:9090/live/FHZW_1200.m3u8": {
+      "channel_id": "PhoenixChineseChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8": {
+      "channel_id": "PhoenixInfoNewsChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://php.17186.eu.org/phtv/fhzx.m3u8": {
+      "channel_id": "PhoenixInfoNewsChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "http://125.210.152.18:9090/live/FHZX_1200.m3u8": {
+      "channel_id": "PhoenixInfoNewsChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "https://op-group1-swiftservehd-1.dens.tv/s/s23/index.m3u8": {
+      "channel_id": "PhoenixInfoNewsChannel.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "tls",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "tls",
+          "status": null,
+          "ms": null,
+          "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)"
+        }
+      ]
+    },
+    "http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8": {
+      "channel_id": "GoldenJade.hk",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8": {
+      "channel_id": "NHKGeneralTV.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 3467,
+      "last_error": null,
+      "final_url": "https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/master.m3u8",
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 3467,
+          "error": null
+        }
+      ]
+    },
+    "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8": {
+      "channel_id": "YTSYamagataTV.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1467,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1467,
+          "error": null
+        }
+      ]
+    },
+    "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8": {
+      "channel_id": "SakuranboTV.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1405,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1405,
+          "error": null
+        }
+      ]
+    },
+    "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun": {
+      "channel_id": "CartoonNetwork.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1141,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1141,
+          "error": null
+        }
+      ]
+    },
+    "https://stream3.shopch.jp/HLS/master.m3u8": {
+      "channel_id": "ShopChannel.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1500,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1500,
+          "error": null
+        }
+      ]
+    },
+    "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8": {
+      "channel_id": "TVUYamagata.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1968,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1968,
+          "error": null
+        }
+      ]
+    },
+    "https://tvasahi.mov3.co/hls/tvasahi.m3u8": {
+      "channel_id": "TVAsahi.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8": {
+      "channel_id": "TVTokyo.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun": {
+      "channel_id": "DisneyChannel.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1170,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1170,
+          "error": null
+        }
+      ]
+    },
+    "https://fujitv4.mov3.co/hls/fujitv.m3u8": {
+      "channel_id": "FujiTV.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://ntv5.mov3.co/hls/ntv.m3u8": {
+      "channel_id": "NipponTV.jp",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8": {
+      "channel_id": "HLCGDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1078,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1078,
+          "error": null
+        }
+      ]
+    },
+    "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8": {
+      "channel_id": "HLAODTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1094,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1094,
+          "error": null
+        }
+      ]
+    },
+    "https://624a79c87201d.streamlock.net/MBCTV/TV1.stream/playlist.m3u8": {
+      "channel_id": "MBCGyeongnamTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "_ssl.c:999: The handshake operation timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        }
+      ]
+    },
+    "http://123.254.93.7:1935/tvlive/livestream2/playlist.m3u8": {
+      "channel_id": "HLAQDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8": {
+      "channel_id": "HLDHDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 7108,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 7108,
+          "error": null
+        }
+      ]
+    },
+    "https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8": {
+      "channel_id": "HLCNDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "_ssl.c:999: The handshake operation timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        }
+      ]
+    },
+    "http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8": {
+      "channel_id": "HLDQDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1155,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1155,
+          "error": null
+        }
+      ]
+    },
+    "https://5ee9633b25727.streamlock.net/jmbc_tv/_definst_/jmbc_tv.stream/playlist.m3u8": {
+      "channel_id": "HLCXDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "_ssl.c:999: The handshake operation timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        }
+      ]
+    },
+    "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8": {
+      "channel_id": "KTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2328,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2328,
+          "error": null
+        }
+      ]
+    },
+    "https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8": {
+      "channel_id": "HLCQDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1891,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1891,
+          "error": null
+        }
+      ]
+    },
+    "https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8": {
+      "channel_id": "HLCTDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2061,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2061,
+          "error": null
+        }
+      ]
+    },
+    "http://andong.webcasting.co.kr/live/mbc/playlist.m3u8": {
+      "channel_id": "HLAWDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "variants_unreachable",
+      "last_http_status": 200,
+      "last_latency_ms": 1547,
+      "last_error": "none of the variant playlists responded: http://andong.webcasting.co.kr/live/mbc/chunklist_w1343515261.m3u8: HTTP 404",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "variants_unreachable",
+          "status": 200,
+          "ms": 1547,
+          "error": "none of the variant playlists responded: http://andong.webcasting.co.kr/live/mbc/chunklist_w1343515261.m3u8: HTTP 404"
+        }
+      ]
+    },
+    "https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8": {
+      "channel_id": "HLANDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2233,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2233,
+          "error": null
+        }
+      ]
+    },
+    "http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8": {
+      "channel_id": "HLAMDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1453,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1453,
+          "error": null
+        }
+      ]
+    },
+    "http://203.251.91.122:1935/on-air-Backup/tv/playlist.m3u8": {
+      "channel_id": "HLDEDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8": {
+      "channel_id": "HLDGDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://1.222.207.80:1935/live/cjbtv/playlist.m3u8": {
+      "channel_id": "HLDRDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1077,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1077,
+          "error": null
+        }
+      ]
+    },
+    "http://123.140.197.22/stream/1/play.m3u8": {
+      "channel_id": "HLKJDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1000,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1000,
+          "error": null
+        }
+      ]
+    },
+    "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8": {
+      "channel_id": "HLAJDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2281,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2281,
+          "error": null
+        }
+      ]
+    },
+    "https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8": {
+      "channel_id": "HLDPDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 6843,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 6843,
+          "error": null
+        }
+      ]
+    },
+    "https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8": {
+      "channel_id": "HLKUDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "tls",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "tls",
+          "status": null,
+          "ms": null,
+          "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)"
+        }
+      ]
+    },
+    "https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8": {
+      "channel_id": "HLATDTV.kr",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 2640,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 2640,
+          "error": null
+        }
+      ]
+    },
+    "http://61.244.22.4/ch1/ch1.live/playlist.m3u8": {
+      "channel_id": "TDMOuMun.mo",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "https://live3.tdm.com.mo/ch1/ch1.live/playlist.m3u8": {
+      "channel_id": "TDMOuMun.mo",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "_ssl.c:999: The handshake operation timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        }
+      ]
+    },
+    "https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8": {
+      "channel_id": "TDMMacauSatellite.mo",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "_ssl.c:999: The handshake operation timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        }
+      ]
+    },
+    "https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8": {
+      "channel_id": "TDMEntertainment.mo",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "_ssl.c:999: The handshake operation timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        }
+      ]
+    },
+    "https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8": {
+      "channel_id": "TDMInformation.mo",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "_ssl.c:999: The handshake operation timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        }
+      ]
+    },
+    "https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8": {
+      "channel_id": "TDMSports.mo",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "_ssl.c:999: The handshake operation timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        }
+      ]
+    },
+    "https://cdn.qd.je/163189/ch8": {
+      "channel_id": "Channel8.sg",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1844,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1844,
+          "error": null
+        }
+      ]
+    },
+    "https://cdn.qd.je/163189/chu": {
+      "channel_id": "ChannelU.sg",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1983,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1983,
+          "error": null
+        }
+      ]
+    },
+    "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8": {
+      "channel_id": "AnimaxAsia.sg",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://125.227.210.55:3056/VideoInput/play.ts": {
+      "channel_id": "AnimaxAsia.sg",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8": {
+      "channel_id": "CGNTVChinese.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1577,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1577,
+          "error": null
+        }
+      ]
+    },
+    "http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8": {
+      "channel_id": "MOMOTV.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://23.237.10.66:16372": {
+      "channel_id": "CTiVariety.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8": {
+      "channel_id": "IndigenousTV.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "http://162.19.247.76:22222/live/taishi/index.m3u8": {
+      "channel_id": "TTV.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "timeout",
+      "last_http_status": null,
+      "last_latency_ms": null,
+      "last_error": "request timed out",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        }
+      ]
+    },
+    "https://pulltv1.wanfudaluye.com/live/tv1.m3u8": {
+      "channel_id": "DaAi1.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "blocked",
+      "last_http_status": 403,
+      "last_latency_ms": null,
+      "last_error": "HTTP 403",
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "blocked",
+          "status": 403,
+          "ms": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
+    "https://live.streamingfast.net/osmflivech2.m3u8": {
+      "channel_id": "Good2.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1702,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1702,
+          "error": null
+        }
+      ]
+    },
+    "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8": {
+      "channel_id": "HakkaTV.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "ok",
+      "last_http_status": 200,
+      "last_latency_ms": 1952,
+      "last_error": null,
+      "consecutive_failures": 0,
+      "last_ok_utc": "2026-12-01T02:05:03Z",
+      "dead_since_utc": null,
+      "total_ok": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": true,
+          "result": "ok",
+          "status": 200,
+          "ms": 1952,
+          "error": null
+        }
+      ]
+    },
+    "http://seb.sason.top/ptv/ftv.php?id=ms": {
+      "channel_id": "FTV.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://seb.sason.top/ptv/ftv.php?id=dy": {
+      "channel_id": "FTVOne.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    },
+    "http://seb.sason.top/sc/hsxw_fhd.m3u8": {
+      "channel_id": "CTSNews.tw",
+      "first_seen_utc": "2026-12-01T02:05:03Z",
+      "last_checked_utc": "2026-12-01T02:05:03Z",
+      "last_result": "http_502",
+      "last_http_status": 502,
+      "last_latency_ms": null,
+      "last_error": "HTTP 502",
+      "consecutive_failures": 1,
+      "total_fail": 1,
+      "history": [
+        {
+          "at": "2026-12-01T02:05:03Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": null,
+          "error": "HTTP 502"
+        }
+      ]
+    }
+  }
+}

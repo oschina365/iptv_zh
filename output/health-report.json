@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-01T02:05:03Z",
+  "policy": {
+    "failure_threshold": 3,
+    "blocked_status_codes": [
+      401,
+      403,
+      451
+    ],
+    "blocked_counts_as_failure": false,
+    "probe_variants": 2,
+    "probe_segment": false,
+    "stale_retention_days": 60
+  },
+  "summary": {
+    "streams_total": 261,
+    "probed": 261,
+    "probed_ok": 102,
+    "probed_failed": 129,
+    "probed_blocked": 30,
+    "probed_skipped": 0,
+    "alive": 102,
+    "unknown": 0,
+    "failing": 129,
+    "blocked": 30,
+    "dead": 0,
+    "channels_total": 172,
+    "channels_playable": 172,
+    "newly_dead": 0,
+    "restored": 0
+  },
+  "dead_streams": [],
+  "restored_streams": [],
+  "channels_without_sources": []
+}

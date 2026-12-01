@@ -128,12 +128,19 @@ def main() -> int:
             "categories": row["categories"],
             "streams": [],
         })
-        channel_summary[row["channel_id"]]["streams"].append({
+        stream_entry = {
             "url": row["stream_url"],
             "quality": row["quality"],
             "status": row["status"],
             "updated_at": row["updated_at"],
-        })
+        }
+        # Keep playback hints so the health checker can probe the stream the
+        # same way a player would.
+        if row.get("referrer"):
+            stream_entry["referrer"] = row["referrer"]
+        if row.get("user_agent"):
+            stream_entry["user_agent"] = row["user_agent"]
+        channel_summary[row["channel_id"]]["streams"].append(stream_entry)
 
     payload = {
         "source": "https://github.com/iptv-org/iptv",

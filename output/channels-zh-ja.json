@@ -1,7 +1,7 @@
 {
   "source": "https://github.com/iptv-org/iptv",
   "api": "https://iptv-org.github.io/api",
-  "generated_at_utc": "2026-12-01T01:30:26Z",
+  "generated_at_utc": "2026-12-01T02:50:21Z",
   "language_filter": [
     "jpn",
     "zho"
@@ -84,7 +84,8 @@
           "url": "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8",
           "quality": "576i",
           "status": null,
-          "updated_at": null
+          "updated_at": null,
+          "user_agent": "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
         }
       ]
     },
@@ -743,7 +744,8 @@
           "url": "https://op-group1-swiftservesd-1.dens.tv/s/s29/index.m3u8",
           "quality": "480p",
           "status": null,
-          "updated_at": null
+          "updated_at": null,
+          "user_agent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36"
         },
         {
           "url": "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8",
@@ -1047,7 +1049,8 @@
           "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
           "quality": "960p",
           "status": null,
-          "updated_at": null
+          "updated_at": null,
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
         }
       ]
     },
@@ -2643,7 +2646,8 @@
           "url": "https://op-group1-swiftservehd-1.dens.tv/s/s23/index.m3u8",
           "quality": null,
           "status": null,
-          "updated_at": null
+          "updated_at": null,
+          "user_agent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36"
         }
       ]
     },
