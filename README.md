@@ -30,7 +30,7 @@ python health_check.py
 bash run_daily.sh
 ```
 
-脚本固定按 `update_playlist.py` → `health_check.py` 的顺序执行，日志写入 `logs/`（保留最近 30 份）。抓取 iptv-org 时会自动检测本机 HTTP 代理（33210 / 7890 / 7891 / 7897），健康检测默认直连，避免代理出口影响对直播源的判断。
+脚本固定按 `update_playlist.py` → `health_check.py` 的顺序执行，日志写入 `logs/`（保留最近 30 份）。抓取 iptv-org 时会自动检测本机 HTTP 代理（33210 / 7890 / 7891 / 7897），健康检测默认直连，避免代理出口影响对直播源的判断。执行结束后会等待 3 秒再退出，方便双击运行时查看结果；`EXIT_DELAY=0` 可关闭等待。
 
 ```bash
 bash run_daily.sh --no-proxy                         # 全程直连

@@ -11,14 +11,33 @@
 #   PYTHON=python3                       指定 Python 解释器
 #   IPTV_PROXY=http://127.0.0.1:33210    抓取用代理（自动检测失效时使用）
 #   HEALTH_ARGS="--timeout 8 --workers 24"   追加给 health_check.py 的参数
+#   EXIT_DELAY=3                         结束后等待几秒再退出（0 = 立即退出）
 #
 # 日志写入 logs/run-YYYYmmdd-HHMMSS.log，自动只保留最近 30 份。
 # 执行顺序固定为 update_playlist.py -> health_check.py；前者失败会中止，不跑后者。
 
 set -uo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)" || exit 1
-cd "$SCRIPT_DIR" || exit 1
+EXIT_DELAY="${EXIT_DELAY:-3}"
+case "$EXIT_DELAY" in
+  ''|*[!0-9]*) EXIT_DELAY=3 ;;
+esac
+
+# 防止双击运行结束时窗口一闪而过。
+pause_before_exit() {
+  [ "$EXIT_DELAY" -gt 0 ] || return 0
+  printf '\n窗口将在 %s 秒后自动关闭（EXIT_DELAY=0 可关闭）...\n' "$EXIT_DELAY"
+  sleep 10
+}
+
+finish() {
+  local status="${1:-0}"
+  pause_before_exit
+  exit "$status"
+}
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)" || finish 1
+cd "$SCRIPT_DIR" || finish 1
 
 LOG_DIR="$SCRIPT_DIR/logs"
 mkdir -p "$LOG_DIR"
@@ -47,8 +66,9 @@ usage() {
   PYTHON           Python 解释器（默认 python）
   IPTV_PROXY       自动检测失败时使用的抓取代理
   HEALTH_ARGS      追加给 health_check.py 的参数
+  EXIT_DELAY       结束后等待秒数（默认 3，0 = 立即退出）
 
-日志: logs/run-YYYYmmdd-HHMMSS.log（保留最近 30 份）
+日志: logs/run-YYYYmmdd-HHMMSS-PID.log（保留最近 30 份）
 EOF
 }
 
@@ -61,7 +81,7 @@ while [ "$#" -gt 0 ]; do
     --proxy)
       if [ "$#" -lt 2 ] || [ -z "$2" ]; then
         echo "错误：--proxy 需要一个 URL，例如 --proxy http://127.0.0.1:33210" >&2
-        exit 2
+        finish 2
       fi
       PROXY_MODE="explicit"
       PROXY_URL="$2"
@@ -83,14 +103,14 @@ while [ "$#" -gt 0 ]; do
     *)
       echo "未知参数：$1" >&2
       usage >&2
-      exit 2
+      finish 2
       ;;
   esac
 done
 
 if [ "$PROXY_MODE" = "explicit" ] && [ -z "$PROXY_URL" ]; then
   echo "错误：--proxy 的 URL 不能为空" >&2
-  exit 2
+  finish 2
 fi
 
 log() {
@@ -171,7 +191,7 @@ fi
 
 if ! command -v "$PYTHON" >/dev/null 2>&1; then
   echo "错误：找不到 Python 解释器 '$PYTHON'，可用 PYTHON 环境变量指定。" >&2
-  exit 127
+  finish 127
 fi
 
 log "脚本目录：$SCRIPT_DIR"
@@ -193,7 +213,7 @@ fi || {
   status=$?
   log "列表生成失败，跳过健康检测。"
   cleanup_logs
-  exit "$status"
+  finish "$status"
 }
 
 # ---------------------------------------------------------------------------
@@ -218,9 +238,9 @@ if [ "$RUN_HEALTH" -eq 1 ]; then
     run_step "健康检测（health_check.py）" "${HEALTH_CMD[@]}"
   fi || {
     status=$?
-    log "健康检测失败（移动网络故障时会拒绝写入，保护现有列表）。"
+    log "健康检测失败（网络故障时会拒绝写入，保护现有列表）。"
     cleanup_logs
-    exit "$status"
+    finish "$status"
   }
 else
   log "已按 --no-health 跳过健康检测。"
@@ -228,4 +248,4 @@ fi
 
 cleanup_logs
 log "全部完成。"
-exit 0
+finish 0
