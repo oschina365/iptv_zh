@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T02:54:31Z",
+  "checked_at_utc": "2026-12-01T02:57:23Z",
   "policy": {
     "failure_threshold": 3,
     "blocked_status_codes": [
@@ -26,7 +26,7 @@
     "dead": 128,
     "channels_total": 172,
     "channels_playable": 118,
-    "newly_dead": 128,
+    "newly_dead": 0,
     "restored": 0
   },
   "dead_streams": [
@@ -35,8 +35,8 @@
       "channel_name": "BRTV 卡酷少儿",
       "url": "http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -66,6 +66,14 @@
           "status": 502,
           "ms": 5014,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5031,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -74,8 +82,8 @@
       "channel_name": "CCTV-1 综合",
       "url": "http://198.204.240.250:82/live/cctv1.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "invalid_playlist",
       "last_http_status": 200,
@@ -105,6 +113,14 @@
           "status": 200,
           "ms": 2608,
           "error": "response is not a valid M3U8 playlist"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "invalid_playlist",
+          "status": 200,
+          "ms": 2577,
+          "error": "response is not a valid M3U8 playlist"
         }
       ]
     },
@@ -113,8 +129,8 @@
       "channel_name": "CCTV-16 奥林匹克",
       "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "invalid_playlist",
       "last_http_status": 200,
@@ -144,6 +160,14 @@
           "status": 200,
           "ms": 1264,
           "error": "response is not a valid M3U8 playlist"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "invalid_playlist",
+          "status": 200,
+          "ms": 1250,
+          "error": "response is not a valid M3U8 playlist"
         }
       ]
     },
@@ -152,8 +176,8 @@
       "channel_name": "CCTV-4K 超高清",
       "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "invalid_playlist",
       "last_http_status": 200,
@@ -183,6 +207,14 @@
           "status": 200,
           "ms": 2532,
           "error": "response is not a valid M3U8 playlist"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "invalid_playlist",
+          "status": 200,
+          "ms": 2578,
+          "error": "response is not a valid M3U8 playlist"
         }
       ]
     },
@@ -191,8 +223,8 @@
       "channel_name": "CCTV-5+ 体育赛事",
       "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_500",
       "last_http_status": 500,
@@ -222,6 +254,14 @@
           "status": 500,
           "ms": 1922,
           "error": "HTTP 500"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_500",
+          "status": 500,
+          "ms": 1953,
+          "error": "HTTP 500"
         }
       ]
     },
@@ -230,8 +270,8 @@
       "channel_name": "CCTV-6 电影",
       "url": "https://live.eac-news.com/CCTV/streams/cctv6.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_500",
       "last_http_status": 500,
@@ -261,6 +301,14 @@
           "status": 500,
           "ms": 1702,
           "error": "HTTP 500"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_500",
+          "status": 500,
+          "ms": 1796,
+          "error": "HTTP 500"
         }
       ]
     },
@@ -269,8 +317,8 @@
       "channel_name": "CCTV-9 纪录",
       "url": "https://xykt-fix.github.io/Y77.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "variants_unreachable",
       "last_http_status": 200,
@@ -300,6 +348,14 @@
           "status": 200,
           "ms": 1358,
           "error": "none of the variant playlists responded: https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce046: [WinError 10054] 远程主机强迫关闭了一个现有的连接。; https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce0"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "variants_unreachable",
+          "status": 200,
+          "ms": 1328,
+          "error": "none of the variant playlists responded: https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce046: [WinError 10054] 远程主机强迫关闭了一个现有的连接。; https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce0"
         }
       ]
     },
@@ -308,8 +364,8 @@
       "channel_name": "CCTV-女性时尚",
       "url": "http://223.110.245.169/PLTV/4/224/3221227026/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -339,6 +395,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -347,8 +411,8 @@
       "channel_name": "CHC动作电影",
       "url": "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -378,6 +442,14 @@
           "status": 502,
           "ms": 5014,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -386,8 +458,8 @@
       "channel_name": "CHC家庭影院",
       "url": "http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -417,6 +489,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5014,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -425,8 +505,8 @@
       "channel_name": "MBC慶南",
       "url": "https://624a79c87201d.streamlock.net/MBCTV/TV1.stream/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -456,6 +536,14 @@
           "status": null,
           "ms": null,
           "error": "_ssl.c:999: The handshake operation timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
         }
       ]
     },
@@ -464,8 +552,8 @@
       "channel_name": "MBC江原嶺東",
       "url": "http://123.254.93.7:1935/tvlive/livestream2/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -495,6 +583,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -503,8 +599,8 @@
       "channel_name": "MOMO購物台",
       "url": "http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -534,6 +630,14 @@
           "status": 502,
           "ms": 4407,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 4172,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -542,8 +646,8 @@
       "channel_name": "TVB翡翠台",
       "url": "http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -568,6 +672,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "timeout",
           "status": null,
@@ -581,8 +693,8 @@
       "channel_name": "アニマックス",
       "url": "http://125.227.210.55:3056/VideoInput/play.ts",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -612,6 +724,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -620,8 +740,8 @@
       "channel_name": "东方卫视国际",
       "url": "https://op-group1-swiftservesd-1.dens.tv/s/s29/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "tls",
       "last_http_status": null,
@@ -651,6 +771,14 @@
           "status": null,
           "ms": null,
           "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "tls",
+          "status": null,
+          "ms": null,
+          "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)"
         }
       ]
     },
@@ -659,8 +787,8 @@
       "channel_name": "东方卫视国际",
       "url": "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_404",
       "last_http_status": 404,
@@ -690,6 +818,14 @@
           "status": 404,
           "ms": 1609,
           "error": "HTTP 404"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_404",
+          "status": 404,
+          "ms": 1577,
+          "error": "HTTP 404"
         }
       ]
     },
@@ -698,8 +834,8 @@
       "channel_name": "中国教育电视台",
       "url": "http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -729,6 +865,14 @@
           "status": 502,
           "ms": 5015,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -737,8 +881,8 @@
       "channel_name": "中国教育电视台",
       "url": "http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -768,6 +912,14 @@
           "status": 502,
           "ms": 5015,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5032,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -776,8 +928,8 @@
       "channel_name": "中国气象频道",
       "url": "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -807,6 +959,14 @@
           "status": 502,
           "ms": 5015,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -815,8 +975,8 @@
       "channel_name": "中天綜合台",
       "url": "http://23.237.10.66:16372",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -846,6 +1006,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -854,8 +1022,8 @@
       "channel_name": "中央新影-发现之旅",
       "url": "http://125.210.152.18:9090/live/FXZL_750.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -885,6 +1053,14 @@
           "status": 502,
           "ms": 5014,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -893,8 +1069,8 @@
       "channel_name": "云南卫视",
       "url": "http://183.207.248.71/cntv/live1/yunnanstv/yunnanstv",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -924,6 +1100,14 @@
           "status": 502,
           "ms": 5061,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5061,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -932,8 +1116,8 @@
       "channel_name": "云南卫视",
       "url": "http://183.207.248.71/gitv/live1/G_YUNNAN/G_YUNNAN",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -963,6 +1147,14 @@
           "status": 502,
           "ms": 5063,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5030,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -971,8 +1163,8 @@
       "channel_name": "云南卫视",
       "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225591/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1001,6 +1193,14 @@
           "result": "http_502",
           "status": 502,
           "ms": 5016,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
           "error": "HTTP 502"
         }
       ]
@@ -1010,8 +1210,8 @@
       "channel_name": "云南卫视",
       "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221225838/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1040,6 +1240,14 @@
           "result": "http_502",
           "status": 502,
           "ms": 5015,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
           "error": "HTTP 502"
         }
       ]
@@ -1049,8 +1257,8 @@
       "channel_name": "云南卫视",
       "url": "http://223.110.245.173/PLTV/4/224/3221225838/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1080,6 +1288,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1088,8 +1304,8 @@
       "channel_name": "云南卫视",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1114,6 +1330,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -1127,8 +1351,8 @@
       "channel_name": "云南卫视",
       "url": "https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -1153,6 +1377,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "timeout",
           "status": null,
@@ -1166,8 +1398,8 @@
       "channel_name": "亞洲劇台",
       "url": "http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -1197,6 +1429,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -1205,8 +1445,8 @@
       "channel_name": "休闲资讯频道",
       "url": "http://119.166.53.110:85/tsfile/live/1004_1.m3u8?authid=0&key=txiptv&playlive=1",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1231,6 +1471,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -1244,8 +1492,8 @@
       "channel_name": "光州文化放送",
       "url": "https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -1270,6 +1518,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "timeout",
           "status": null,
@@ -1283,8 +1539,8 @@
       "channel_name": "全州文化放送",
       "url": "https://5ee9633b25727.streamlock.net/jmbc_tv/_definst_/jmbc_tv.stream/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -1314,6 +1570,14 @@
           "status": null,
           "ms": null,
           "error": "_ssl.c:999: The handshake operation timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
         }
       ]
     },
@@ -1322,8 +1586,8 @@
       "channel_name": "兵团卫视",
       "url": "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1353,6 +1617,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1361,8 +1633,8 @@
       "channel_name": "内蒙古广播电视台",
       "url": "http://1.24.190.98:10080/hls/39/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1387,6 +1659,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -1400,8 +1680,8 @@
       "channel_name": "内蒙古广播电视台",
       "url": "http://110.19.156.172:9901/tsfile/live/1003_1.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1426,6 +1706,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -1439,8 +1727,8 @@
       "channel_name": "内蒙古广播电视台",
       "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221225836/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1470,6 +1758,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1478,8 +1774,8 @@
       "channel_name": "凉山彝语频道",
       "url": "http://118.122.2.29:9999/hls/47/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1509,6 +1805,14 @@
           "status": 502,
           "ms": 5014,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5031,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1517,8 +1821,8 @@
       "channel_name": "北京卫视",
       "url": "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1548,6 +1852,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1556,8 +1868,8 @@
       "channel_name": "北京卫视",
       "url": "http://ivi.bupt.edu.cn/hls/btv1.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1586,6 +1898,14 @@
           "result": "http_502",
           "status": 502,
           "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5032,
           "error": "HTTP 502"
         }
       ]
@@ -1595,8 +1915,8 @@
       "channel_name": "卫视频道",
       "url": "http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1626,6 +1946,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1634,8 +1962,8 @@
       "channel_name": "卫视频道",
       "url": "http://117.169.120.140:8080/live/ningxiastv/.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1665,6 +1993,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1673,8 +2009,8 @@
       "channel_name": "卫视频道",
       "url": "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1704,6 +2040,14 @@
           "status": 502,
           "ms": 47,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 47,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1712,8 +2056,8 @@
       "channel_name": "卫视频道",
       "url": "http://183.207.248.71/gitv/live1/G_NINGXIA/G_NINGXIA",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1743,6 +2087,14 @@
           "status": 502,
           "ms": 5047,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5063,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1751,8 +2103,8 @@
       "channel_name": "卫视频道",
       "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1782,6 +2134,14 @@
           "status": 502,
           "ms": 5015,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5014,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1790,8 +2150,8 @@
       "channel_name": "卫视频道",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1821,6 +2181,14 @@
           "status": 502,
           "ms": 5015,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1829,8 +2197,8 @@
       "channel_name": "台视",
       "url": "http://162.19.247.76:22222/live/taishi/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -1860,6 +2228,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -1868,12 +2244,12 @@
       "channel_name": "安東文化放送",
       "url": "http://andong.webcasting.co.kr/live/mbc/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "variants_unreachable",
       "last_http_status": 200,
-      "last_error": "none of the variant playlists responded: http://andong.webcasting.co.kr/live/mbc/chunklist_w49608326.m3u8: HTTP 404",
+      "last_error": "none of the variant playlists responded: http://andong.webcasting.co.kr/live/mbc/chunklist_w346679381.m3u8: HTTP 404",
       "in_current_playlist": true,
       "recent_history": [
         {
@@ -1899,6 +2275,14 @@
           "status": 200,
           "ms": 1391,
           "error": "none of the variant playlists responded: http://andong.webcasting.co.kr/live/mbc/chunklist_w49608326.m3u8: HTTP 404"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "variants_unreachable",
+          "status": 200,
+          "ms": 1280,
+          "error": "none of the variant playlists responded: http://andong.webcasting.co.kr/live/mbc/chunklist_w346679381.m3u8: HTTP 404"
         }
       ]
     },
@@ -1907,12 +2291,12 @@
       "channel_name": "安顺新闻综合频道",
       "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "variants_unreachable",
       "last_http_status": 200,
-      "last_error": "none of the variant playlists responded: https://8cfc2af6a1d27ed5c668d9651c63e8c7.livehwc4.com/hplayer1.juyun.tv/camera/154379194.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=7896c894a14748e04f2c68875f2bf6e7: timeout",
+      "last_error": "none of the variant playlists responded: https://8cfc2af6a1d27ed5c668d9651c63e8c7.livehwc4.com/hplayer1.juyun.tv/camera/154379194.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=68e7901ae613f27e6ec34f3087b0602a: timeout",
       "in_current_playlist": true,
       "recent_history": [
         {
@@ -1938,6 +2322,14 @@
           "status": 200,
           "ms": 77,
           "error": "none of the variant playlists responded: https://8cfc2af6a1d27ed5c668d9651c63e8c7.livehwc4.com/hplayer1.juyun.tv/camera/154379194.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=7896c894a14748e04f2c68875f2bf6e7: timeout"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "variants_unreachable",
+          "status": 200,
+          "ms": 79,
+          "error": "none of the variant playlists responded: https://8cfc2af6a1d27ed5c668d9651c63e8c7.livehwc4.com/hplayer1.juyun.tv/camera/154379194.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=68e7901ae613f27e6ec34f3087b0602a: timeout"
         }
       ]
     },
@@ -1946,8 +2338,8 @@
       "channel_name": "山东卫视",
       "url": "http://125.210.152.18:9090/live/SDWSHD_H265.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -1977,6 +2369,14 @@
           "status": 502,
           "ms": 5014,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -1985,8 +2385,8 @@
       "channel_name": "影视频道",
       "url": "http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2016,6 +2416,14 @@
           "status": 502,
           "ms": 5014,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2024,8 +2432,8 @@
       "channel_name": "新闻综合频道",
       "url": "http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2055,6 +2463,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2063,8 +2479,8 @@
       "channel_name": "株式會社 大邱放送",
       "url": "http://203.251.91.122:1935/on-air-Backup/tv/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -2094,6 +2510,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -2102,8 +2526,8 @@
       "channel_name": "民視",
       "url": "http://seb.sason.top/ptv/ftv.php?id=ms",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2133,6 +2557,14 @@
           "status": 502,
           "ms": 9000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 9031,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2141,8 +2573,8 @@
       "channel_name": "民視第一台",
       "url": "http://seb.sason.top/ptv/ftv.php?id=dy",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2172,6 +2604,14 @@
           "status": 502,
           "ms": 9031,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 9047,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2180,8 +2620,8 @@
       "channel_name": "江苏体育休闲频道",
       "url": "http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2211,6 +2651,14 @@
           "status": 502,
           "ms": 5047,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5078,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2219,8 +2667,8 @@
       "channel_name": "江苏体育休闲频道",
       "url": "http://183.207.249.12/PLTV/4/224/3221225935/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2250,6 +2698,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2258,8 +2714,8 @@
       "channel_name": "江苏体育休闲频道",
       "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225935/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2289,6 +2745,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5014,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2297,8 +2761,8 @@
       "channel_name": "江苏公共新闻",
       "url": "http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2328,6 +2792,14 @@
           "status": 502,
           "ms": 5045,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5062,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2336,8 +2808,8 @@
       "channel_name": "江苏卫视",
       "url": "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2367,6 +2839,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2375,8 +2855,8 @@
       "channel_name": "江苏卫视",
       "url": "http://117.169.120.140:8080/live/hdjiangsustv/.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2406,6 +2886,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2414,8 +2902,8 @@
       "channel_name": "江苏卫视",
       "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-jiangsustv/HD-2500k-1080P-jiangsustv",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2445,6 +2933,14 @@
           "status": 502,
           "ms": 5061,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5062,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2453,8 +2949,8 @@
       "channel_name": "江苏卫视",
       "url": "http://183.207.248.71/cntv/live1/jiangsustv/jiangsustv",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2484,6 +2980,14 @@
           "status": 502,
           "ms": 5061,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5046,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2492,8 +2996,8 @@
       "channel_name": "江苏卫视",
       "url": "http://183.207.248.71/gitv/live1/JSWS-HD/JSWS-HD",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2523,6 +3027,14 @@
           "status": 502,
           "ms": 5062,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5063,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2531,8 +3043,8 @@
       "channel_name": "江苏卫视",
       "url": "http://183.207.249.34/PLTV/4/224/3221227402/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2562,6 +3074,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2570,8 +3090,8 @@
       "channel_name": "江苏卫视",
       "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2596,6 +3116,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -2609,8 +3137,8 @@
       "channel_name": "江苏卫视",
       "url": "http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2640,6 +3168,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2648,8 +3184,8 @@
       "channel_name": "江苏卫视",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2674,6 +3210,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -2687,8 +3231,8 @@
       "channel_name": "江苏卫视",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2718,6 +3262,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2726,8 +3278,8 @@
       "channel_name": "江苏卫视",
       "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2757,6 +3309,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2765,8 +3325,8 @@
       "channel_name": "江苏城市频道",
       "url": "http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2796,6 +3356,14 @@
           "status": 502,
           "ms": 5061,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5047,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2804,8 +3372,8 @@
       "channel_name": "江苏城市频道",
       "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221225929/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2835,6 +3403,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2843,8 +3419,8 @@
       "channel_name": "江苏影视频道",
       "url": "http://183.207.248.71/gitv/live1/G_JSYS/G_JSYS",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2874,6 +3450,14 @@
           "status": 502,
           "ms": 5047,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5047,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2882,8 +3466,8 @@
       "channel_name": "江苏影视频道",
       "url": "http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2908,6 +3492,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -2921,8 +3513,8 @@
       "channel_name": "江苏教育频道",
       "url": "http://183.207.248.71/gitv/live1/G_JSJY/G_JSJY",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2952,6 +3544,14 @@
           "status": 502,
           "ms": 5046,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5031,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2960,8 +3560,8 @@
       "channel_name": "江苏教育频道",
       "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -2991,6 +3591,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -2999,8 +3607,8 @@
       "channel_name": "江苏综艺频道",
       "url": "http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3030,6 +3638,14 @@
           "status": 502,
           "ms": 5032,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5046,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3038,8 +3654,8 @@
       "channel_name": "浙江卫视",
       "url": "http://112.25.48.68/live/program/live/zjwshd/4000000/mnf.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3069,6 +3685,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3077,8 +3701,8 @@
       "channel_name": "浙江卫视",
       "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-zhejiangstv/HD-2500k-1080P-zhejiangstv",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3108,6 +3732,14 @@
           "status": 502,
           "ms": 5093,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5046,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3116,8 +3748,8 @@
       "channel_name": "浙江卫视",
       "url": "http://183.207.248.71/cntv/live1/zhejiangstv/zhejiangstv",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3147,6 +3779,14 @@
           "status": 502,
           "ms": 5063,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5077,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3155,8 +3795,8 @@
       "channel_name": "浙江卫视",
       "url": "http://183.207.248.71/gitv/live1/G_ZHEJIANG/G_ZHEJIANG",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3186,6 +3826,14 @@
           "status": 502,
           "ms": 5062,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5079,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3194,8 +3842,8 @@
       "channel_name": "浙江卫视",
       "url": "http://183.207.249.34/PLTV/4/224/3221227393/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3225,6 +3873,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3233,8 +3889,8 @@
       "channel_name": "浙江卫视",
       "url": "http://223.110.243.173/PLTV/3/224/3221227215/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3264,6 +3920,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3272,8 +3936,8 @@
       "channel_name": "浙江卫视",
       "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227483/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3303,6 +3967,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3311,8 +3983,8 @@
       "channel_name": "浙江卫视",
       "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221227393/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3342,6 +4014,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3350,8 +4030,8 @@
       "channel_name": "浙江卫视",
       "url": "http://223.110.254.210:6610/cntv/live1/zhejiangstv/zhejiangstv/1.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3381,6 +4061,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3389,8 +4077,8 @@
       "channel_name": "浙江卫视",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3415,6 +4103,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -3428,8 +4124,8 @@
       "channel_name": "浙江卫视",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3454,6 +4150,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -3467,8 +4171,8 @@
       "channel_name": "深圳卫视",
       "url": "http://112.25.48.68/live/program/live/szwshd/4000000/mnf.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3498,6 +4202,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3506,8 +4218,8 @@
       "channel_name": "深圳卫视",
       "url": "http://117.169.120.140:8080/live/hdshenzhenstv/.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3537,6 +4249,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3545,8 +4265,8 @@
       "channel_name": "深圳卫视",
       "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shenzhenstv/HD-2500k-1080P-shenzhenstv",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3576,6 +4296,14 @@
           "status": 502,
           "ms": 5047,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5047,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3584,8 +4312,8 @@
       "channel_name": "深圳卫视",
       "url": "http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3615,6 +4343,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3623,8 +4359,8 @@
       "channel_name": "深圳卫视",
       "url": "http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3654,6 +4390,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3662,8 +4406,8 @@
       "channel_name": "深圳卫视",
       "url": "http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3693,6 +4437,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5061,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3701,8 +4453,8 @@
       "channel_name": "深圳卫视",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3732,6 +4484,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3740,8 +4500,8 @@
       "channel_name": "深圳卫视",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225741/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3771,6 +4531,14 @@
           "status": 502,
           "ms": 5014,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3779,8 +4547,8 @@
       "channel_name": "深圳卫视",
       "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3810,6 +4578,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3818,8 +4594,8 @@
       "channel_name": "深圳卫视",
       "url": "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3849,6 +4625,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3857,8 +4641,8 @@
       "channel_name": "深圳卫视",
       "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3888,6 +4672,14 @@
           "status": 502,
           "ms": 5032,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3896,8 +4688,8 @@
       "channel_name": "滁州市广播电视台 公共频道",
       "url": "http://live.cztv.cc:85/live/ggpd.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3927,6 +4719,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5030,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3935,8 +4735,8 @@
       "channel_name": "滁州市广播电视台 新闻综合频道",
       "url": "http://live.cztv.cc:85/live/xwpd.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -3966,6 +4766,14 @@
           "status": 502,
           "ms": 5014,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -3974,8 +4782,8 @@
       "channel_name": "滁州市广播电视台 科教频道",
       "url": "http://live.cztv.cc:85/live/sjpd.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4005,6 +4813,14 @@
           "status": 502,
           "ms": 5015,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4013,8 +4829,8 @@
       "channel_name": "澳視澳門",
       "url": "http://61.244.22.4/ch1/ch1.live/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4044,6 +4860,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -4052,8 +4876,8 @@
       "channel_name": "澳視澳門",
       "url": "https://live3.tdm.com.mo/ch1/ch1.live/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4078,6 +4902,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "timeout",
           "status": null,
@@ -4091,8 +4923,8 @@
       "channel_name": "澳門-MACAU",
       "url": "https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4117,6 +4949,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "timeout",
           "status": null,
@@ -4130,8 +4970,8 @@
       "channel_name": "澳門綜藝",
       "url": "https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4156,6 +4996,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "timeout",
           "status": null,
@@ -4169,8 +5017,8 @@
       "channel_name": "澳門資訊頻道",
       "url": "https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4195,6 +5043,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "timeout",
           "status": null,
@@ -4208,8 +5064,8 @@
       "channel_name": "澳門體育頻道",
       "url": "https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4239,6 +5095,14 @@
           "status": null,
           "ms": null,
           "error": "_ssl.c:999: The handshake operation timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "_ssl.c:999: The handshake operation timed out"
         }
       ]
     },
@@ -4247,8 +5111,8 @@
       "channel_name": "福建综合频道",
       "url": "http://120.39.52.202:5140/福建综合",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "network",
       "last_http_status": null,
@@ -4278,6 +5142,14 @@
           "status": null,
           "ms": null,
           "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 30-33: ordinal not in range(128)"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "network",
+          "status": null,
+          "ms": null,
+          "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 30-33: ordinal not in range(128)"
         }
       ]
     },
@@ -4286,8 +5158,8 @@
       "channel_name": "纪实人文频道",
       "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4317,6 +5189,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4325,8 +5205,8 @@
       "channel_name": "美亞電影台",
       "url": "http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4351,6 +5231,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "timeout",
           "status": null,
@@ -4364,8 +5252,8 @@
       "channel_name": "美亞電影台",
       "url": "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4390,6 +5278,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "timeout",
           "status": null,
@@ -4403,8 +5299,8 @@
       "channel_name": "美亞電影台",
       "url": "http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4434,6 +5330,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -4442,8 +5346,8 @@
       "channel_name": "華視新聞資訊台",
       "url": "http://seb.sason.top/sc/hsxw_fhd.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4473,6 +5377,14 @@
           "status": 502,
           "ms": 9046,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 9015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4481,8 +5393,8 @@
       "channel_name": "釜山文化放送",
       "url": "https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "tls",
       "last_http_status": null,
@@ -4512,6 +5424,14 @@
           "status": null,
           "ms": null,
           "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "tls",
+          "status": null,
+          "ms": null,
+          "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)"
         }
       ]
     },
@@ -4520,8 +5440,8 @@
       "channel_name": "青少旅游频道",
       "url": "http://119.166.53.110:85/tsfile/live/0002_1.m3u8?authid=0&key=txiptv&playlive=1",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4551,6 +5471,14 @@
           "status": 502,
           "ms": 5000,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5016,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4559,8 +5487,8 @@
       "channel_name": "风尚购物",
       "url": "http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4590,6 +5518,14 @@
           "status": 502,
           "ms": 5046,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5062,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4598,8 +5534,8 @@
       "channel_name": "鳳凰衛視中文台",
       "url": "http://125.210.152.18:9090/live/FHZW_1200.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4628,6 +5564,14 @@
           "result": "http_502",
           "status": 502,
           "ms": 5016,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
           "error": "HTTP 502"
         }
       ]
@@ -4637,8 +5581,8 @@
       "channel_name": "鳳凰衛視中文台",
       "url": "http://223.110.245.139/PLTV/3/224/3221226922/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4668,6 +5612,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4676,8 +5628,8 @@
       "channel_name": "鳳凰衛視中文台",
       "url": "http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4707,6 +5659,14 @@
           "status": 502,
           "ms": 5015,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4715,8 +5675,8 @@
       "channel_name": "鳳凰衛視中文台",
       "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4746,6 +5706,14 @@
           "status": 502,
           "ms": 5016,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4754,8 +5722,8 @@
       "channel_name": "鳳凰衛視資訊台",
       "url": "http://125.210.152.18:9090/live/FHZX_1200.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4780,6 +5748,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5015,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
@@ -4793,8 +5769,8 @@
       "channel_name": "鳳凰衛視資訊台",
       "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4824,6 +5800,14 @@
           "status": 502,
           "ms": 5015,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4832,8 +5816,8 @@
       "channel_name": "鳳凰衛視資訊台",
       "url": "http://php.17186.eu.org/phtv/fhzx.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4863,6 +5847,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -4871,8 +5863,8 @@
       "channel_name": "鳳凰衛視資訊台",
       "url": "https://op-group1-swiftservehd-1.dens.tv/s/s23/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "tls",
       "last_http_status": null,
@@ -4902,6 +5894,14 @@
           "status": null,
           "ms": null,
           "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "tls",
+          "status": null,
+          "ms": null,
+          "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)"
         }
       ]
     },
@@ -4910,8 +5910,8 @@
       "channel_name": "黃金翡翠台",
       "url": "http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "timeout",
       "last_http_status": null,
@@ -4941,6 +5941,14 @@
           "status": null,
           "ms": null,
           "error": "request timed out"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "timeout",
+          "status": null,
+          "ms": null,
+          "error": "request timed out"
         }
       ]
     },
@@ -4949,8 +5957,8 @@
       "channel_name": "黑龙江电视台",
       "url": "http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -4980,6 +5988,14 @@
           "status": 502,
           "ms": 5046,
           "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5063,
+          "error": "HTTP 502"
         }
       ]
     },
@@ -4988,8 +6004,8 @@
       "channel_name": "黑龙江电视台",
       "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8",
       "dead_since_utc": "2026-12-01T02:54:31Z",
-      "consecutive_failures": 3,
-      "last_checked_utc": "2026-12-01T02:54:31Z",
+      "consecutive_failures": 4,
+      "last_checked_utc": "2026-12-01T02:57:23Z",
       "last_ok_utc": null,
       "last_result": "http_502",
       "last_http_status": 502,
@@ -5014,6 +6030,14 @@
         },
         {
           "at": "2026-12-01T02:54:31Z",
+          "ok": false,
+          "result": "http_502",
+          "status": 502,
+          "ms": 5000,
+          "error": "HTTP 502"
+        },
+        {
+          "at": "2026-12-01T02:57:23Z",
           "ok": false,
           "result": "http_502",
           "status": 502,
