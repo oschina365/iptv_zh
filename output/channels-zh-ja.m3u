@@ -31,12 +31,12 @@ http://74.91.26.218:82/live/cctv4hd.m3u8
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV4Europe.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际欧洲
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",CCTV-4 中文国际美洲
+https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际美洲
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 #EXTINF:-1 tvg-id="CCTV4K.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-4K 超高清
 http://198.204.240.250:82/live/cctv4k.m3u8
-#EXTINF:-1 tvg-id="CCTV5Plus.cn" group-title="CN · Sports" tvg-country="CN" tvg-quality="1080p",CCTV-5+ 体育赛事
-https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
 #EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
@@ -83,8 +83,6 @@ http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 #EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn" group-title="CN · Documentary" tvg-country="CN",中央新影-发现之旅
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="JilinRuralChannel.cn" group-title="CN · Lifestyle" tvg-country="CN",乡村频道
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
 #EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN",云南卫视
 https://h5cul1yar48um3t.wcetv.com/hls/yunnantv.m3u8
 #EXTINF:-1 tvg-id="QTV4.cn" group-title="CN · General" tvg-country="CN",休闲资讯频道
@@ -109,8 +107,6 @@ http://110.185.237.164:8888/hls/30/index.m3u8
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8
 #EXTINF:-1 tvg-id="QTV3.cn" group-title="CN · Movies" tvg-country="CN",影视频道
 http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8
-#EXTINF:-1 tvg-id="JilinMovieChannel.cn" group-title="CN · Movies" tvg-country="CN",影视频道
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
 #EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn" group-title="CN · Culture" tvg-country="CN",文旅频道
 https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 #EXTINF:-1 tvg-id="QTV1.cn" group-title="CN · News" tvg-country="CN",新闻综合频道
@@ -145,8 +141,6 @@ https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="QTV2.cn" group-title="CN · Lifestyle" tvg-country="CN",生活服务频道
 http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
-#EXTINF:-1 tvg-id="JilinLifestyleChannel.cn" group-title="CN · Lifestyle" tvg-country="CN",生活频道
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
 #EXTINF:-1 tvg-id="BaichengTV.cn" group-title="CN · General" tvg-country="CN",白城新闻综合频道
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-id="JiangxiEconomyLifeChannel.cn" group-title="CN · Business" tvg-country="CN",经济生活频道
@@ -157,14 +151,8 @@ https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="TonghuaTV.cn" group-title="CN · News" tvg-country="CN",通化县广播电视台
 http://139.211.217.79:9004/hls/75/index.m3u8
-#EXTINF:-1 tvg-id="TonghuaTV.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",通化县广播电视台
-http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
-#EXTINF:-1 tvg-id="TonghuaTV.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",通化县广播电视台
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 #EXTINF:-1 tvg-id="QTV5.cn" group-title="CN · General" tvg-country="CN",都市频道
 http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
-#EXTINF:-1 tvg-id="JilinCityChannel.cn" group-title="CN · Lifestyle" tvg-country="CN",都市频道
-https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
 #EXTINF:-1 tvg-id="JiangxiCityChannel.cn" group-title="CN · General" tvg-country="CN",都市频道
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8
 #EXTINF:-1 tvg-id="HunanWomensChannel.cn" group-title="CN · Lifestyle" tvg-country="CN",长沙女性频道
