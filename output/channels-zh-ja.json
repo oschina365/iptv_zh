@@ -1,7 +1,7 @@
 {
   "source": "https://github.com/iptv-org/iptv",
   "api": "https://iptv-org.github.io/api",
-  "generated_at_utc": "2026-12-05T12:14:59Z",
+  "generated_at_utc": "2026-12-06T12:12:10Z",
   "language_filter": [
     "jpn",
     "zho"
@@ -27,8 +27,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -56,10 +56,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 66,
+            "latency_ms": 255,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -73,10 +73,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1928,
+            "latency_ms": 1037,
             "last_error": null,
             "dead_since_utc": null
           }
@@ -88,11 +88,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 8,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 9,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-01T02:51:29Z",
             "last_http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 117,
             "last_error": "response is not a valid M3U8 playlist",
             "dead_since_utc": "2026-12-01T03:26:05Z"
           }
@@ -104,11 +104,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 200,
-            "latency_ms": 74,
+            "latency_ms": 235,
             "last_error": "response is not a valid M3U8 playlist",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
@@ -133,10 +133,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 65,
+            "latency_ms": 234,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -151,10 +151,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 1450,
+            "latency_ms": 735,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           }
@@ -179,10 +179,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 68,
+            "latency_ms": 233,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -208,10 +208,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 63,
+            "latency_ms": 230,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -237,10 +237,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 3297,
+            "latency_ms": 5762,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -254,10 +254,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 65,
+            "latency_ms": 252,
             "last_error": null,
             "dead_since_utc": null
           }
@@ -282,10 +282,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 951,
+            "latency_ms": 232,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -311,10 +311,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 67,
+            "latency_ms": 232,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -339,11 +339,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 200,
-            "latency_ms": 35,
+            "latency_ms": 115,
             "last_error": "response is not a valid M3U8 playlist",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
@@ -369,10 +369,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 73,
+            "latency_ms": 234,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -398,10 +398,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 947,
+            "latency_ms": 252,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -427,10 +427,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 66,
+            "latency_ms": 234,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -456,10 +456,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 82,
+            "latency_ms": 252,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -485,10 +485,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 522,
+            "latency_ms": 779,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -502,10 +502,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1064,
+            "latency_ms": 1233,
             "last_error": null,
             "dead_since_utc": null
           }
@@ -530,10 +530,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 310,
+            "latency_ms": 491,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -547,10 +547,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 214,
+            "latency_ms": 79,
             "last_error": null,
             "dead_since_utc": null
           }
@@ -573,13 +573,13 @@
           "status": null,
           "updated_at": null,
           "health": {
-            "state": "alive",
-            "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "state": "failing",
+            "consecutive_failures": 1,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-05T12:17:40Z",
             "last_http_status": 200,
-            "latency_ms": 981,
-            "last_error": null,
+            "latency_ms": 229,
+            "last_error": "response is not a valid M3U8 playlist",
             "dead_since_utc": null
           },
           "preferred": true
@@ -603,11 +603,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 4,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 5,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-01T03:33:24Z",
             "last_http_status": 200,
-            "latency_ms": 673,
+            "latency_ms": 867,
             "last_error": "none of the variant playlists responded: https://168.sryze.cc/163189/cctv5p: HTTP 404",
             "dead_since_utc": "2026-12-04T04:35:55Z"
           }
@@ -619,11 +619,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 502,
-            "latency_ms": 989,
+            "latency_ms": 1608,
             "last_error": "HTTP 502",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
@@ -648,10 +648,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 65,
+            "latency_ms": 231,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -665,10 +665,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 94,
+            "latency_ms": 347,
             "last_error": null,
             "dead_since_utc": null
           }
@@ -680,11 +680,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 500,
-            "latency_ms": 1633,
+            "latency_ms": 459,
             "last_error": "HTTP 500",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
@@ -709,10 +709,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 87,
+            "latency_ms": 253,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -738,10 +738,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 88,
+            "latency_ms": 251,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -765,10 +765,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 66,
+            "latency_ms": 234,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -793,11 +793,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 200,
-            "latency_ms": 64,
+            "latency_ms": 100,
             "last_error": "none of the variant playlists responded: https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce046: timed out; https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=bcf14a4a3e6e598f7af33d06606ce046: timed out",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
@@ -822,10 +822,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 135,
+            "latency_ms": 172,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -851,10 +851,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 125,
+            "latency_ms": 168,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -880,10 +880,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 125,
+            "latency_ms": 174,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -909,10 +909,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 130,
+            "latency_ms": 169,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -936,10 +936,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 121,
+            "latency_ms": 167,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -965,10 +965,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 130,
+            "latency_ms": 174,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -981,8 +981,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1010,10 +1010,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 128,
+            "latency_ms": 431,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1039,10 +1039,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 122,
+            "latency_ms": 178,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1068,10 +1068,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 129,
+            "latency_ms": 170,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1097,10 +1097,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 128,
+            "latency_ms": 168,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1126,10 +1126,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 125,
+            "latency_ms": 172,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1155,10 +1155,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 125,
+            "latency_ms": 168,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1183,8 +1183,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1209,8 +1209,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1236,10 +1236,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 403,
+            "latency_ms": 190,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1265,8 +1265,8 @@
           "user_agent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1281,11 +1281,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 404,
-            "latency_ms": 744,
+            "latency_ms": 1394,
             "last_error": "HTTP 404",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
@@ -1310,10 +1310,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1219,
+            "latency_ms": 1973,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1327,10 +1327,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1738,
+            "latency_ms": 2943,
             "last_error": null,
             "dead_since_utc": null
           }
@@ -1354,8 +1354,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1382,8 +1382,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1410,8 +1410,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1439,10 +1439,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1496,
+            "latency_ms": 863,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1456,10 +1456,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 2706,
+            "latency_ms": 1457,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           }
@@ -1484,10 +1484,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 130,
+            "latency_ms": 168,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1500,8 +1500,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1530,11 +1530,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 4,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 5,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-01T03:33:24Z",
             "last_http_status": 567,
-            "latency_ms": 1476,
+            "latency_ms": 924,
             "last_error": "HTTP 567",
             "dead_since_utc": "2026-12-04T04:35:55Z"
           }
@@ -1559,10 +1559,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 183,
+            "latency_ms": 70,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1575,8 +1575,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1591,8 +1591,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1607,8 +1607,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1623,8 +1623,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1639,8 +1639,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1655,8 +1655,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1671,8 +1671,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1700,10 +1700,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1489,
+            "latency_ms": 1335,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1716,8 +1716,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1745,10 +1745,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 1307,
+            "latency_ms": 1872,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -1771,8 +1771,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1798,10 +1798,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1380,
+            "latency_ms": 1343,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1816,10 +1816,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1234,
+            "latency_ms": 681,
             "last_error": null,
             "dead_since_utc": null
           }
@@ -1831,8 +1831,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1847,8 +1847,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1863,8 +1863,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1891,8 +1891,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1920,10 +1920,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 2250,
+            "latency_ms": 2295,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -1936,8 +1936,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1952,8 +1952,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1980,8 +1980,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -1996,12 +1996,12 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
-            "last_error": "Remote end closed connection without response",
+            "last_error": "[Errno 104] Connection reset by peer",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
         },
@@ -2012,8 +2012,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2028,8 +2028,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2044,8 +2044,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2060,8 +2060,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2089,10 +2089,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1312,
+            "latency_ms": 607,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2116,10 +2116,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 997,
+            "latency_ms": 573,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2144,12 +2144,12 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 200,
-            "latency_ms": 1827,
-            "last_error": "none of the variant playlists responded: https://14769ccad573a2388a716f2ade587c96.livehwc4.com/hplayer1.juyun.tv/camera/154379194.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=d81b2c539d2020de3b1924d6a4416c20: timeout",
+            "latency_ms": 1345,
+            "last_error": "none of the variant playlists responded: https://49c1f938208318cdf8288bc36b62472a.livehwc4.com/hplayer1.juyun.tv/camera/154379194.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=b295769d003ff0b19d5e6270c9206d9e: timeout",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
         }
@@ -2174,10 +2174,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 1169,
+            "latency_ms": 646,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -2202,8 +2202,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2231,10 +2231,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 490,
+            "latency_ms": 1446,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2260,10 +2260,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 924,
+            "latency_ms": 690,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -2289,10 +2289,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 552,
+            "latency_ms": 520,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2305,8 +2305,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2333,12 +2333,12 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 4,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 5,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-01T03:33:24Z",
-            "last_http_status": null,
-            "latency_ms": null,
-            "last_error": "_ssl.c:994: The handshake operation timed out",
+            "last_http_status": 567,
+            "latency_ms": 650,
+            "last_error": "HTTP 567",
             "dead_since_utc": "2026-12-04T04:35:55Z"
           }
         }
@@ -2362,10 +2362,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 3607,
+            "latency_ms": 1156,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2391,10 +2391,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 439,
+            "latency_ms": 577,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2407,8 +2407,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2436,10 +2436,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 856,
+            "latency_ms": 470,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2465,10 +2465,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 2663,
+            "latency_ms": 915,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2494,10 +2494,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 1015,
+            "latency_ms": 687,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -2523,10 +2523,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1159,
+            "latency_ms": 1115,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2552,10 +2552,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 4901,
+            "latency_ms": 4496,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2581,10 +2581,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 3720,
+            "latency_ms": 1274,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2610,10 +2610,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 2435,
+            "latency_ms": 1687,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2639,10 +2639,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 2369,
+            "latency_ms": 1608,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2667,8 +2667,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2683,8 +2683,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2699,8 +2699,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2728,10 +2728,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 3016,
+            "latency_ms": 2647,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -2744,8 +2744,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2770,8 +2770,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2786,8 +2786,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2802,8 +2802,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2818,8 +2818,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2834,8 +2834,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2850,8 +2850,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2866,8 +2866,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2882,8 +2882,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2898,8 +2898,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2914,8 +2914,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2930,8 +2930,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -2958,12 +2958,12 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
-            "last_error": "timed out",
+            "last_error": "Remote end closed connection without response",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
         },
@@ -2974,8 +2974,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3002,8 +3002,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3018,8 +3018,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3046,8 +3046,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3062,8 +3062,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3090,8 +3090,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3119,10 +3119,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 6489,
+            "latency_ms": 974,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -3136,10 +3136,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 692,
+            "latency_ms": 1311,
             "last_error": null,
             "dead_since_utc": null
           }
@@ -3161,8 +3161,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3177,8 +3177,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3193,8 +3193,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3209,8 +3209,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3225,8 +3225,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3241,8 +3241,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3257,8 +3257,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3273,8 +3273,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3289,8 +3289,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3305,8 +3305,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3321,8 +3321,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3348,10 +3348,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 2615,
+            "latency_ms": 1253,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -3364,8 +3364,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3380,8 +3380,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3396,8 +3396,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3412,8 +3412,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3428,8 +3428,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3444,8 +3444,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3460,8 +3460,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3476,8 +3476,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3492,8 +3492,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3508,8 +3508,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3524,8 +3524,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3553,10 +3553,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1011,
+            "latency_ms": 926,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -3581,8 +3581,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3609,8 +3609,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3638,8 +3638,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3667,10 +3667,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1485,
+            "latency_ms": 952,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -3696,10 +3696,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 415,
+            "latency_ms": 405,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -3724,11 +3724,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 4,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 5,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-01T03:33:24Z",
             "last_http_status": 567,
-            "latency_ms": 1177,
+            "latency_ms": 777,
             "last_error": "HTTP 567",
             "dead_since_utc": "2026-12-04T04:35:55Z"
           }
@@ -3753,10 +3753,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1209,
+            "latency_ms": 1376,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -3781,8 +3781,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3807,8 +3807,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -3836,10 +3836,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 920,
+            "latency_ms": 696,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -3865,10 +3865,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1481,
+            "latency_ms": 867,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -3895,10 +3895,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 467,
+            "latency_ms": 2114,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -3924,10 +3924,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 505,
+            "latency_ms": 458,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -3940,11 +3940,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 4,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 5,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-01T03:33:24Z",
             "last_http_status": 567,
-            "latency_ms": 860,
+            "latency_ms": 482,
             "last_error": "HTTP 567",
             "dead_since_utc": "2026-12-04T04:35:55Z"
           }
@@ -3956,12 +3956,12 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 4,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 5,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-01T03:33:24Z",
-            "last_http_status": null,
-            "latency_ms": null,
-            "last_error": "_ssl.c:994: The handshake operation timed out",
+            "last_http_status": 567,
+            "latency_ms": 834,
+            "last_error": "HTTP 567",
             "dead_since_utc": "2026-12-04T04:35:55Z"
           }
         }
@@ -3985,10 +3985,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 784,
+            "latency_ms": 423,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -4013,11 +4013,11 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 4,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 5,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-01T03:33:24Z",
             "last_http_status": 567,
-            "latency_ms": 1157,
+            "latency_ms": 721,
             "last_error": "HTTP 567",
             "dead_since_utc": "2026-12-04T04:35:55Z"
           }
@@ -4042,10 +4042,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 634,
+            "latency_ms": 715,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4071,10 +4071,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 2,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 1258,
+            "latency_ms": 888,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4100,10 +4100,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 2,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 1251,
+            "latency_ms": 800,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4129,10 +4129,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 2,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 821,
+            "latency_ms": 1290,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4159,10 +4159,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 538,
+            "latency_ms": 530,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -4175,8 +4175,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4201,8 +4201,8 @@
           "updated_at": null,
           "health": {
             "state": "failing",
-            "consecutive_failures": 1,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 2,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-04T04:35:55Z",
             "last_http_status": null,
             "latency_ms": null,
@@ -4230,8 +4230,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4258,8 +4258,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4274,8 +4274,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4301,10 +4301,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 119,
+            "latency_ms": 64,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4329,8 +4329,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4357,8 +4357,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4386,10 +4386,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 401,
-            "latency_ms": 5423,
+            "latency_ms": 5408,
             "last_error": "HTTP 401",
             "dead_since_utc": null
           },
@@ -4411,13 +4411,13 @@
           "status": null,
           "updated_at": null,
           "health": {
-            "state": "alive",
+            "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-05T12:17:40Z",
-            "last_http_status": 200,
-            "latency_ms": 96,
-            "last_error": null,
+            "last_http_status": 403,
+            "latency_ms": 30,
+            "last_error": "HTTP 403",
             "dead_since_utc": null
           },
           "preferred": true
@@ -4428,13 +4428,13 @@
           "status": null,
           "updated_at": null,
           "health": {
-            "state": "alive",
+            "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-05T12:17:40Z",
-            "last_http_status": 200,
-            "latency_ms": 557,
-            "last_error": null,
+            "last_http_status": 403,
+            "latency_ms": 181,
+            "last_error": "HTTP 403",
             "dead_since_utc": null
           }
         }
@@ -4456,10 +4456,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 137,
+            "latency_ms": 30,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4473,10 +4473,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 173,
+            "latency_ms": 240,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           }
@@ -4499,10 +4499,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 171,
+            "latency_ms": 136,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4526,10 +4526,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 188,
+            "latency_ms": 248,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4555,10 +4555,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 188,
+            "latency_ms": 135,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4583,8 +4583,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4599,8 +4599,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4615,8 +4615,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4644,10 +4644,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 40,
+            "latency_ms": 29,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -4661,10 +4661,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 33,
+            "latency_ms": 25,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           }
@@ -4688,8 +4688,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4704,8 +4704,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4720,8 +4720,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4736,8 +4736,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4764,8 +4764,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4780,8 +4780,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4796,8 +4796,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4813,8 +4813,8 @@
           "user_agent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4839,8 +4839,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -4868,10 +4868,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 809,
+            "latency_ms": 536,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -4897,10 +4897,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 540,
+            "latency_ms": 381,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -4926,10 +4926,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 496,
+            "latency_ms": 342,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -4956,10 +4956,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 412,
+            "latency_ms": 371,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -4985,10 +4985,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 761,
+            "latency_ms": 358,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5014,10 +5014,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 208,
+            "latency_ms": 181,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5043,10 +5043,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 260,
+            "latency_ms": 285,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -5072,10 +5072,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 151,
+            "latency_ms": 318,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -5101,10 +5101,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 419,
+            "latency_ms": 389,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5130,10 +5130,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 182,
+            "latency_ms": 313,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -5159,10 +5159,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 206,
+            "latency_ms": 114,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -5188,10 +5188,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 486,
+            "latency_ms": 413,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5217,10 +5217,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 475,
+            "latency_ms": 396,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5245,12 +5245,12 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
-            "last_error": "timed out",
+            "last_error": "[Errno 113] No route to host",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
         }
@@ -5273,8 +5273,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5302,10 +5302,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1158,
+            "latency_ms": 1164,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5330,8 +5330,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5359,10 +5359,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 477,
+            "latency_ms": 392,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5387,8 +5387,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5417,10 +5417,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1155,
+            "latency_ms": 1046,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5446,10 +5446,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 990,
+            "latency_ms": 1045,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5475,10 +5475,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 951,
+            "latency_ms": 833,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5503,12 +5503,12 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 200,
-            "latency_ms": 991,
-            "last_error": "none of the variant playlists responded: http://andong.webcasting.co.kr/live/mbc/chunklist_w627231800.m3u8: HTTP 404",
+            "latency_ms": 1079,
+            "last_error": "none of the variant playlists responded: http://andong.webcasting.co.kr/live/mbc/chunklist_w384283303.m3u8: HTTP 404",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
         }
@@ -5532,10 +5532,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1064,
+            "latency_ms": 1001,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5561,10 +5561,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 997,
+            "latency_ms": 837,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5589,8 +5589,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5618,10 +5618,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 797,
+            "latency_ms": 702,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -5645,13 +5645,13 @@
           "status": null,
           "updated_at": null,
           "health": {
-            "state": "alive",
+            "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": "2026-12-05T12:17:40Z",
-            "last_http_status": 200,
-            "latency_ms": 496,
-            "last_error": null,
+            "last_http_status": 403,
+            "latency_ms": 493,
+            "last_error": "HTTP 403",
             "dead_since_utc": null
           },
           "preferred": true
@@ -5676,10 +5676,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 332,
+            "latency_ms": 408,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5705,10 +5705,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 950,
+            "latency_ms": 867,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5734,10 +5734,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1024,
+            "latency_ms": 888,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5762,12 +5762,12 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
-            "last_error": "timed out",
+            "last_error": "[Errno 113] No route to host",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
         }
@@ -5791,10 +5791,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1070,
+            "latency_ms": 860,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -5819,8 +5819,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5835,8 +5835,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5863,8 +5863,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5891,8 +5891,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5919,8 +5919,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5947,8 +5947,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -5976,10 +5976,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 47,
+            "latency_ms": 144,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -6005,10 +6005,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 70,
+            "latency_ms": 134,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -6034,10 +6034,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 1320,
+            "latency_ms": 60,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -6050,8 +6050,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -6079,10 +6079,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 670,
+            "latency_ms": 205,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -6107,12 +6107,12 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
-            "last_error": "timed out",
+            "last_error": "[Errno 113] No route to host",
             "dead_since_utc": "2026-12-01T02:54:31Z"
           }
         }
@@ -6136,10 +6136,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 67,
+            "latency_ms": 79,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -6162,8 +6162,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -6191,10 +6191,10 @@
           "health": {
             "state": "blocked",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": 403,
-            "latency_ms": 465,
+            "latency_ms": 1075,
             "last_error": "HTTP 403",
             "dead_since_utc": null
           },
@@ -6220,10 +6220,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 589,
+            "latency_ms": 481,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -6249,10 +6249,10 @@
           "health": {
             "state": "alive",
             "consecutive_failures": 0,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
-            "last_ok_utc": "2026-12-05T12:17:40Z",
+            "last_checked_utc": "2026-12-06T12:14:52Z",
+            "last_ok_utc": "2026-12-06T12:14:52Z",
             "last_http_status": 200,
-            "latency_ms": 147,
+            "latency_ms": 69,
             "last_error": null,
             "dead_since_utc": null
           },
@@ -6277,8 +6277,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -6305,8 +6305,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -6333,8 +6333,8 @@
           "updated_at": null,
           "health": {
             "state": "dead",
-            "consecutive_failures": 10,
-            "last_checked_utc": "2026-12-05T12:17:40Z",
+            "consecutive_failures": 11,
+            "last_checked_utc": "2026-12-06T12:14:52Z",
             "last_ok_utc": null,
             "last_http_status": null,
             "latency_ms": null,
@@ -6345,10 +6345,10 @@
       ]
     }
   ],
-  "healthy_stream_count": 99,
+  "healthy_stream_count": 95,
   "dead_stream_count": 134,
   "m3u_stream_count": 128,
-  "health_checked_at_utc": "2026-12-05T12:17:40Z",
+  "health_checked_at_utc": "2026-12-06T12:14:52Z",
   "health_policy": {
     "failure_threshold": 3,
     "blocked_status_codes": [
