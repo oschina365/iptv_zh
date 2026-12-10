@@ -161,8 +161,6 @@ http://139.211.217.79:9004/hls/75/index.m3u8
 http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 #EXTINF:-1 tvg-id="JiangxiCityChannel.cn" group-title="CN · General" tvg-country="CN",都市频道
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8
-#EXTINF:-1 tvg-id="HunanWomensChannel.cn" group-title="CN · Lifestyle" tvg-country="CN",长沙女性频道
-http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8
 #EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn" group-title="CN · Legislative" tvg-country="CN",长沙政法频道
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
 #EXTINF:-1 tvg-id="HunanNewsChannel.cn" group-title="CN · News" tvg-country="CN",长沙新闻频道
