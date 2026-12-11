@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="CCTV1.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-1 综合
+http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn" group-title="CN · General" tvg-country="CN" tvg-quality="720p",CCTV-1 综合
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn" group-title="CN · General" tvg-country="CN",CCTV-1 综合
@@ -79,8 +81,6 @@ https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
-#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
-http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn" group-title="CN · Documentary" tvg-country="CN",中央新影-发现之旅
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="YunnanSatelliteTV.cn" group-title="CN · General" tvg-country="CN",云南卫视
@@ -123,8 +123,6 @@ https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn" group-title="CN · News" tvg-country="CN",新闻频道
 http://hwapi.yntv.net/ew265l/848y54.m3u8
-#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn" group-title="CN · Travel" tvg-country="CN",旅游生活频道
-https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn" group-title="CN · General" tvg-country="CN",汉语综合频道
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn" group-title="CN · General" tvg-country="CN",江苏公共新闻
@@ -151,8 +149,6 @@ http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-id="JiangxiEconomyLifeChannel.cn" group-title="CN · Business" tvg-country="CN",经济生活频道
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8
-#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn" group-title="CN · General" tvg-country="CN",综合频道
-https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn" group-title="CN · General" tvg-country="CN",综艺旅游频道
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="TonghuaTV.cn" group-title="CN · News" tvg-country="CN",通化县广播电视台
@@ -233,8 +229,6 @@ http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
 #EXTINF:-1 tvg-id="HLDRDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="540p",淸州放送
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="HLKJDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="720p",濟州放送
-http://123.140.197.22/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="HLAJDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="352p",濟州文化放送
 https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDPDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="540p",蔚山放送
