@@ -217,6 +217,8 @@ http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
 https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAODTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="720p",MBC忠北
 http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAODTV.kr" group-title="KR · General" tvg-country="KR",MBC忠北
+https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDHDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="1080p",光州放送
 https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDQDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="406p",全州放送
@@ -235,6 +237,8 @@ http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
 #EXTINF:-1 tvg-id="HLDRDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="540p",淸州放送
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+#EXTINF:-1 tvg-id="HLKJDTV.kr" group-title="KR · General" tvg-country="KR",濟州放送
+https://media.jibs.co.kr/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="HLAJDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="352p",濟州文化放送
 https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDPDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="540p",蔚山放送
