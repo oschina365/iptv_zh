@@ -11,10 +11,10 @@ https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
 http://74.91.26.218:82/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-id="CCTV12.cn" group-title="CN · Lifestyle" tvg-country="CN" tvg-quality="720p",CCTV-12 社会与法
 http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",CCTV-13 新闻
-http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="720p",CCTV-13 新闻
 http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",CCTV-13 新闻
+http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="CCTV14.cn" group-title="CN · Kids" tvg-country="CN" tvg-quality="1080p",CCTV-14 少儿
 http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV15.cn" group-title="CN · Music" tvg-country="CN" tvg-quality="720p",CCTV-15 音乐
@@ -35,6 +35,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际美洲
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV4K.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-4K 超高清
+http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
@@ -78,9 +80,9 @@ https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-id="CETV3.cn" group-title="CN · Education" tvg-country="CN",中国教育电视台
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
-http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
-#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
+#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
+http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn" group-title="CN · Documentary" tvg-country="CN",中央新影-发现之旅
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="QTV4.cn" group-title="CN · General" tvg-country="CN",休闲资讯频道
@@ -127,8 +129,6 @@ https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn" group-title="CN · General" tvg-country="CN",江苏公共新闻
 https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
-#EXTINF:-1 tvg-id="HebeiTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="2160p",河北电视台
-https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-id="HebeiTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="540p",河北电视台
 https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 #EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="2160p",深圳卫视
@@ -151,8 +151,6 @@ http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn" group-title="CN · General" tvg-country="CN",综合频道
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-#EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn" group-title="CN · General" tvg-country="CN",综艺旅游频道
-http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="TonghuaTV.cn" group-title="CN · News" tvg-country="CN",通化县广播电视台
 http://139.211.217.79:9004/hls/75/index.m3u8
 #EXTINF:-1 tvg-id="QTV5.cn" group-title="CN · General" tvg-country="CN",都市频道
@@ -165,8 +163,6 @@ http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
 #EXTINF:-1 tvg-id="QTV6.cn" group-title="CN · Lifestyle" tvg-country="CN",青少旅游频道
 http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
-#EXTINF:-1 tvg-id="BreadTV.cn" group-title="CN · General" tvg-country="CN" tvg-quality="720p",面包台
-https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 #EXTINF:-1 tvg-id="HOYInfotainment.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",HOY 資訊台
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 #EXTINF:-1 tvg-id="CelestialMovies.hk" group-title="HK · Movies" tvg-country="HK" tvg-quality="576i",天映频道
@@ -193,8 +189,6 @@ https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/maste
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
 #EXTINF:-1 tvg-id="SakuranboTV.jp" group-title="JP · General" tvg-country="JP" tvg-quality="1080i",さくらんぼテレビ
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.jp" group-title="JP · Animation" tvg-country="JP",カートゥーン ネットワーク
-http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="ShopChannel.jp" group-title="JP · Shop" tvg-country="JP" tvg-quality="1080p",ショップチャンネル
 https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:-1 tvg-id="TVUYamagata.jp" group-title="JP · General" tvg-country="JP" tvg-quality="1080i",テレビユー山形
@@ -203,16 +197,10 @@ https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f4
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
 #EXTINF:-1 tvg-id="TVTokyo.jp" group-title="JP · General" tvg-country="JP",テレビ東京
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.jp" group-title="JP · Kids" tvg-country="JP",ディズニー・チャンネル
-http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 #EXTINF:-1 tvg-id="FujiTV.jp" group-title="JP · General" tvg-country="JP",フジテレビ
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 tvg-id="NipponTV.jp" group-title="JP · General" tvg-country="JP",日本テレビ
 https://ntv5.mov3.co/hls/ntv.m3u8
-#EXTINF:-1 tvg-id="HLCGDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="360p",G1放送
-http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="HLCGDTV.kr" group-title="KR · General" tvg-country="KR",G1放送
-https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAODTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="720p",MBC忠北
 http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAODTV.kr" group-title="KR · General" tvg-country="KR",MBC忠北
