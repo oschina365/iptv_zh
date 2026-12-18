@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn" group-title="CN · Kids" tvg-country="CN" tvg-quality="1080p",BRTV 卡酷少儿
+http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 tvg-id="CCTV1.cn" group-title="CN · General" tvg-country="CN" tvg-quality="720p",CCTV-1 综合
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn" group-title="CN · General" tvg-country="CN",CCTV-1 综合
@@ -11,10 +13,10 @@ https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
 http://74.91.26.218:82/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-id="CCTV12.cn" group-title="CN · Lifestyle" tvg-country="CN" tvg-quality="720p",CCTV-12 社会与法
 http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="720p",CCTV-13 新闻
-http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",CCTV-13 新闻
 http://go.bkpcp.top/mg/cctv13
+#EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="720p",CCTV-13 新闻
+http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 tvg-id="CCTV14.cn" group-title="CN · Kids" tvg-country="CN" tvg-quality="1080p",CCTV-14 少儿
 http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV15.cn" group-title="CN · Music" tvg-country="CN" tvg-quality="720p",CCTV-15 音乐
@@ -80,9 +82,9 @@ https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-id="CETV3.cn" group-title="CN · Education" tvg-country="CN",中国教育电视台
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
-http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
-#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
 http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
+#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
+http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 #EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn" group-title="CN · Documentary" tvg-country="CN",中央新影-发现之旅
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="QTV4.cn" group-title="CN · General" tvg-country="CN",休闲资讯频道
@@ -157,10 +159,6 @@ http://139.211.217.79:9004/hls/75/index.m3u8
 http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 #EXTINF:-1 tvg-id="JiangxiCityChannel.cn" group-title="CN · General" tvg-country="CN",都市频道
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8
-#EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn" group-title="CN · Legislative" tvg-country="CN",长沙政法频道
-http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
-#EXTINF:-1 tvg-id="HunanNewsChannel.cn" group-title="CN · News" tvg-country="CN",长沙新闻频道
-http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
 #EXTINF:-1 tvg-id="QTV6.cn" group-title="CN · Lifestyle" tvg-country="CN",青少旅游频道
 http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
 #EXTINF:-1 tvg-id="HOYInfotainment.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",HOY 資訊台
