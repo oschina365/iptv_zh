@@ -33,10 +33,10 @@ http://74.91.26.218:82/live/cctv4hd.m3u8
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV4Europe.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际欧洲
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",CCTV-4 中文国际美洲
-https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际美洲
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",CCTV-4 中文国际美洲
+https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4K.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-4K 超高清
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
@@ -80,9 +80,9 @@ http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",东莞广播电视台
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
-http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
-#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
+#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" group-title="CN · Movies" tvg-country="CN",中央新影-中学生
+http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn" group-title="CN · Documentary" tvg-country="CN",中央新影-发现之旅
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="QTV4.cn" group-title="CN · General" tvg-country="CN",休闲资讯频道
