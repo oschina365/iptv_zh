@@ -13,10 +13,10 @@ https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
 http://74.91.26.218:82/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-id="CCTV12.cn" group-title="CN · Lifestyle" tvg-country="CN" tvg-quality="720p",CCTV-12 社会与法
 http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",CCTV-13 新闻
-http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="720p",CCTV-13 新闻
 http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-id="CCTV13.cn" group-title="CN · News" tvg-country="CN" tvg-quality="1080p",CCTV-13 新闻
+http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="CCTV14.cn" group-title="CN · Kids" tvg-country="CN" tvg-quality="1080p",CCTV-14 少儿
 http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV15.cn" group-title="CN · Music" tvg-country="CN" tvg-quality="720p",CCTV-15 音乐
@@ -35,8 +35,6 @@ https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际美洲
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
-#EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN" tvg-quality="576p",CCTV-4 中文国际美洲
-https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4K.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-4K 超高清
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
@@ -75,6 +73,8 @@ http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="VoATVChina.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",VOA美国之音
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+#EXTINF:-1 tvg-id="DragonTVInternational.cn" group-title="CN · General" tvg-country="CN",东方卫视国际
+https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",东莞广播电视台
 http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",东莞广播电视台
@@ -117,8 +117,6 @@ http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 #EXTINF:-1 tvg-id="NanchangNewsGeneralistChannel.cn" group-title="CN · General" tvg-country="CN",新闻综合频道
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8
-#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",新闻综合频道
-https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn" group-title="CN · News" tvg-country="CN",新闻综合频道
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn" group-title="CN · News" tvg-country="CN",新闻频道
@@ -157,6 +155,10 @@ http://139.211.217.79:9004/hls/75/index.m3u8
 http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 #EXTINF:-1 tvg-id="JiangxiCityChannel.cn" group-title="CN · General" tvg-country="CN",都市频道
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8
+#EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn" group-title="CN · Legislative" tvg-country="CN",长沙政法频道
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
+#EXTINF:-1 tvg-id="ChangshaNewsChannel.cn" group-title="CN · News" tvg-country="CN",长沙新闻频道
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
 #EXTINF:-1 tvg-id="QTV6.cn" group-title="CN · Lifestyle" tvg-country="CN",青少旅游频道
 http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
 #EXTINF:-1 tvg-id="HOYInfotainment.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",HOY 資訊台
