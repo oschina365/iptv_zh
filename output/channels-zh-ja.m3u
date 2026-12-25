@@ -35,6 +35,8 @@ https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV4America.cn" group-title="CN · General" tvg-country="CN",CCTV-4 中文国际美洲
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV4K.cn" group-title="CN · General" tvg-country="CN" tvg-quality="1080p",CCTV-4K 超高清
+http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn" group-title="CN · Movies" tvg-country="CN" tvg-quality="1080p",CCTV-6 电影
@@ -149,8 +151,6 @@ http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn" group-title="CN · General" tvg-country="CN",综合频道
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-#EXTINF:-1 tvg-id="TonghuaTV.cn" group-title="CN · News" tvg-country="CN",通化县广播电视台
-http://139.211.217.79:9004/hls/75/index.m3u8
 #EXTINF:-1 tvg-id="QTV5.cn" group-title="CN · General" tvg-country="CN",都市频道
 http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 #EXTINF:-1 tvg-id="JiangxiCityChannel.cn" group-title="CN · General" tvg-country="CN",都市频道
@@ -163,6 +163,14 @@ https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?
 http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
 #EXTINF:-1 tvg-id="HOYInfotainment.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",HOY 資訊台
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
+#EXTINF:-1 tvg-id="nowBaoguMovies.hk" group-title="HK · Movies" tvg-country="HK",now爆谷台
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+#EXTINF:-1 tvg-id="nowBaoguSuperstars.hk" group-title="HK · Movies" tvg-country="HK",now爆谷星影台
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+#EXTINF:-1 tvg-id="nowChineseDramaChannel.hk" group-title="HK · Entertainment" tvg-country="HK",now華劇台
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+#EXTINF:-1 tvg-id="CelestialClassicMovies.hk" group-title="HK · Movies" tvg-country="HK",天映經典頻道
+http://70.39.201.210/gatt/?id=gat%3A%3Acccm
 #EXTINF:-1 tvg-id="CelestialMovies.hk" group-title="HK · Movies" tvg-country="HK" tvg-quality="576i",天映频道
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 #EXTINF:-1 tvg-id="RTHKTV31.hk" group-title="HK · General" tvg-country="HK" tvg-quality="1080p",港台電視31
@@ -229,8 +237,6 @@ http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 http://123.140.197.22/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="HLKJDTV.kr" group-title="KR · General" tvg-country="KR",濟州放送
 https://media.jibs.co.kr/stream/1/play.m3u8
-#EXTINF:-1 tvg-id="HLAJDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="352p",濟州文化放送
-https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDPDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="540p",蔚山放送
 https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 #EXTINF:-1 tvg-id="HLATDTV.kr" group-title="KR · General" tvg-country="KR" tvg-quality="1080p",麗水文化放送
@@ -243,6 +249,8 @@ https://cdn.qd.je/163189/chu
 https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="CGNTVChinese.tw" group-title="TW · Religious" tvg-country="TW" tvg-quality="1080p",CGN中文台
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="CTiEntertainment.tw" group-title="TW · Entertainment" tvg-country="TW",中天娛樂台
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-id="IndigenousTV.tw" group-title="TW · Culture" tvg-country="TW" tvg-quality="720p",原住民族電視台
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DaAi1.tw" group-title="TW · General" tvg-country="TW" tvg-quality="720p",大愛電視
